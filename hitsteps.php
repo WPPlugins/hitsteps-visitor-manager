@@ -4,14 +4,14 @@ Plugin Name: Hitsteps Visitor Manager
 Plugin URI: http://www.hitsteps.com/
 Description: Hitsteps is a powerful real time website visitor manager, it allow you to view and interact with your visitors in real time.
 Author: hitsteps.com
-Version: 1.01
+Version: 1.02
 Author URI: http://www.hitsteps.com/
 */ 
  
 
 add_action('admin_menu', 'hst_admin_menu');
 add_action('wp_footer', 'hitsteps');
-add_action('wp_head', 'hitst3eps');
+add_action('wp_head', 'hitsteps');
 hitsteps_admin_warnings();
 
 
