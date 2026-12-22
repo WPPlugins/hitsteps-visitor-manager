@@ -1,0 +1,1052 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hitsteps Web Analytics\n"
+"Report-Msgid-Bugs-To: https://www.hitsteps.com/contact.php\n"
+"POT-Creation-Date: 2026-08-30 00:00+0000\n"
+"PO-Revision-Date: 2026-08-30 00:00+0000\n"
+"Last-Translator: Hitsteps <support@hitsteps.com>\n"
+"Language-Team: Hitsteps\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hitsteps-visitor-manager\n"
+
+#: hitsteps.php:954
+msgid "<h2>Nonce is not valid.</h2>"
+msgstr "<h2>O token de segurança não é válido.</h2>"
+
+#: hitsteps.php:949
+msgid "<h2>The API code you entered is not valid. You can find your API code in the Hitsteps dashboard settings.</h2>"
+msgstr "<h2>O código API inserido não é válido. Você encontra seu código API nas configurações do painel Hitsteps.</h2>"
+
+#: hitsteps.php:935
+msgid "<h2>You have entered javascript tracking code. Please use API code instead.</h2>"
+msgstr "<h2>Você inseriu código de rastreamento JavaScript. Use o código API em vez disso.</h2>"
+
+#: hitsteps.php:638
+msgid "Add your <a href=\"%1$s\">Hitsteps API key</a> to start tracking visitors and unlock live analytics in WordPress."
+msgstr "Adicione sua <a href=\"%1$s\">chave API do Hitsteps</a> para começar a rastrear visitantes e liberar análises em tempo real no WordPress."
+
+#: admin-settings-page.php:191
+#: admin-settings-page.php:192
+msgid "Administrator-only widgets"
+msgstr "Componentes somente para administradores"
+
+#: admin-settings-page.php:173
+msgid "Advanced settings"
+msgstr "Configurações avançadas"
+
+#: admin-settings-page.php:160
+msgid "Already have a website in Hitsteps? Paste its API key below instead of using automatic connection."
+msgstr "Já tem um site no Hitsteps? Cole a chave API abaixo em vez de usar a conexão automática."
+
+#: admin-settings-page.php:278
+msgid "App Store"
+msgstr "App Store"
+
+#: hitsteps.php:1408
+#: hitsteps.php:1759
+msgid "Auto-Detect"
+msgstr "Detectar automaticamente"
+
+#: hitsteps.php:835
+#: hitsteps.php:860
+msgid "Cannot find your website address"
+msgstr "Não foi possível encontrar o endereço do seu site"
+
+#: hitsteps.php:836
+#: hitsteps.php:861
+msgid "Cannot find your website name"
+msgstr "Não foi possível encontrar o nome do seu site"
+
+#: admin-settings-page.php:77
+msgid "Choose how to connect"
+msgstr "Escolha como conectar"
+
+#: admin-settings-page.php:221
+msgid "Choose the map shown on the WordPress dashboard."
+msgstr "Escolha o mapa mostrado no painel do WordPress."
+
+#: hitsteps.php:1445
+msgid "Chrome extension"
+msgstr "Extensão do Chrome"
+
+#: admin-settings-page.php:236
+msgid "Click \"Create account and connect\" (or log in)."
+msgstr "Clique em \"Criar conta e conectar\" (ou entre)."
+
+#: admin-settings-page.php:238
+msgid "Come back and open the dashboard: your visit shows as a live visitor."
+msgstr "Volte e abra o painel: sua visita aparece como visitante ao vivo."
+
+#: hitsteps.php:638
+msgid "Connect Hitsteps Analytics."
+msgstr "Conectar análise do Hitsteps."
+
+#: admin-settings-page.php:73
+msgid "Connect Hitsteps automatically"
+msgstr "Conectar Hitsteps automaticamente"
+
+#: admin-settings-page.php:159
+msgid "Connect with an API key"
+msgstr "Conectar com uma chave API"
+
+#: admin-settings-page.php:43
+msgid "Connect your site in one step. Create your account below and Hitsteps installs the tracking for you. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "Conecte seu site em uma única etapa. Crie sua conta abaixo e o Hitsteps instala o rastreamento para você. Comece um teste grátis de 7 dias. Cancele quando quiser antes do fim."
+
+#: admin-settings-page.php:57
+msgid "Connect your site to start tracking."
+msgstr "Conecte seu site para começar o rastreamento."
+
+#: admin-settings-page.php:163
+msgid "Connected and tracking"
+msgstr "Conectado e rastreando"
+
+#: admin-settings-page.php:295
+msgid "Contact support"
+msgstr "Contatar suporte"
+
+#: admin-settings-page.php:293
+msgid "Contact-form analytics"
+msgstr "Análise de formulários de contato"
+
+#: admin-settings-page.php:217
+msgid "Contact-form context"
+msgstr "Contexto do formulário de contato"
+
+#: init.gravityform.php:293
+msgid "Contain a link to click and view visitor profile in web dashboard"
+msgstr "Contém um link para abrir o perfil do visitante no painel na web"
+
+#: admin-settings-page.php:206
+msgid "Count clicks so Hitsteps can build heatmaps and page interaction reports."
+msgstr "Conte cliques para que o Hitsteps possa criar mapas de calor e relatórios de interação de páginas."
+
+#: admin-settings-page.php:74
+msgid "Create an account, or log in to the one you have. We install the API key for you: no code and no theme edits."
+msgstr "Crie uma conta ou entre na que você já tem. Instalamos a chave de API para você: sem código e sem alterações no tema."
+
+#: admin-settings-page.php:78
+msgid "Create account"
+msgstr "Criar conta"
+
+#: admin-settings-page.php:119
+msgid "Create account and connect"
+msgstr "Criar conta e conectar"
+
+#: hitsteps.php:1441
+msgid "Custom Offline Icon: (optional)"
+msgstr "Ícone offline personalizado: (opcional)"
+
+#: hitsteps.php:1439
+msgid "Custom Online Icon: (optional)"
+msgstr "Ícone online personalizado: (opcional)"
+
+#: hitsteps.php:1904
+msgid "Daily Pageviews"
+msgstr "Visualizações diárias de páginas"
+
+#: admin-settings-page.php:176
+#: admin-settings-page.php:177
+msgid "Dashboard summary"
+msgstr "Resumo do painel"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Device"
+msgstr "Dispositivo"
+
+#: api.payload.php:196
+#: api.payload.php:368
+msgid "Direct"
+msgstr "Direto"
+
+#: init.cf7.php:110
+#: init.ninjaform.php:124
+msgid "Disable Visitor Base Visits"
+msgstr "Desativar base do visitante"
+
+#: init.cf7.php:107
+#: init.ninjaform.php:120
+msgid "Disable Visitor IP, Name, ISP and Country information"
+msgstr "Desativar IP, nome, ISP e informações de país do visitante"
+
+#: init.cf7.php:109
+#: init.ninjaform.php:123
+msgid "Disable Visitor More Information Link"
+msgstr "Desativar link de mais informações do visitante"
+
+#: init.cf7.php:108
+#: init.ninjaform.php:122
+msgid "Disable Visitor Viewed Pages Path"
+msgstr "Desativar caminho de páginas vistas do visitante"
+
+#: hitsteps.php:616
+msgid "Dismiss"
+msgstr "Dispensar"
+
+#: admin-settings-page.php:276
+msgid "Download Hitsteps on the App Store"
+msgstr "Baixar Hitsteps na App Store"
+
+#: admin-settings-page.php:278
+msgid "Download on the"
+msgstr "Baixar na"
+
+#: admin-settings-page.php:95
+#: admin-settings-page.php:133
+msgid "Email"
+msgstr "E-mail"
+
+#: hitsteps.php:837
+msgid "Email address is required"
+msgstr "O endereço de e-mail é obrigatório"
+
+#: admin-settings-page.php:187
+msgid "Enabled"
+msgstr "Ativado"
+
+#: admin-settings-page.php:298
+#: hitsteps.php:616
+msgid "Enjoying Hitsteps?"
+msgstr "Gostando do Hitsteps?"
+
+#: admin-settings-page.php:166
+msgid "Enter your website's Hitsteps API key"
+msgstr "Insira a chave API do Hitsteps do seu site"
+
+#: admin-settings-page.php:79
+msgid "Existing account"
+msgstr "Conta existente"
+
+#: welcome-demo.php:24
+msgid "Explore a made-up shop with example visitors. No signup needed. This demo does not show traffic from your website."
+msgstr "Explore uma loja fictícia com visitantes de exemplo. Não é necessário se cadastrar. Esta demo não mostra o tráfego do seu site."
+
+#: admin-settings-page.php:167
+msgid "Find API key"
+msgstr "Encontrar chave API"
+
+#: admin-settings-page.php:169
+msgid "Find the key under Tracking Code in your Hitsteps website settings. Each website has its own key."
+msgstr "Encontre a chave em Código de rastreamento nas configurações do seu site Hitsteps. Cada site tem sua própria chave."
+
+#: hitsteps.php:1445
+msgid "Firefox add-on"
+msgstr "Complemento do Firefox"
+
+#: api.payload.php:260
+msgid "First Visited From"
+msgstr "Primeira visita a partir de"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "First visited"
+msgstr "Primeira visita"
+
+#: admin-settings-page.php:143
+msgid "Forgot password?"
+msgstr "Esqueceu a senha?"
+
+#: admin-settings-page.php:216
+msgid "Form conversions and visitor context"
+msgstr "Conversões de formulários e contexto do visitante"
+
+#: api.payload.php:158
+#: api.payload.php:199
+#: api.payload.php:330
+#: api.payload.php:371
+msgid "From"
+msgstr "De"
+
+#: admin-settings-page.php:280
+msgid "Get Hitsteps on Google Play"
+msgstr "Obter Hitsteps no Google Play"
+
+#: admin-settings-page.php:282
+msgid "Get it on"
+msgstr "Disponível no"
+
+#: admin-settings-page.php:282
+msgid "Google Play"
+msgstr "Google Play"
+
+#: init.gravityform.php:48
+msgid "HS Analytics"
+msgstr "HS Analytics"
+
+#: init.gravityform.php:378
+msgid "HS Base Ref"
+msgstr "Referência base do HS"
+
+#: admin-settings-page.php:206
+#: admin-settings-page.php:207
+#: admin-settings-page.php:265
+msgid "Heatmaps and Page Analysis"
+msgstr "Mapas de calor e análise de páginas"
+
+#: admin-settings-page.php:288
+msgid "Help and resources"
+msgstr "Ajuda e recursos"
+
+#: hitsteps.php:6
+#: hitsteps.php:459
+msgid "Hitsteps"
+msgstr "Hitsteps"
+
+#: hitsteps.php:1233
+msgid "Hitsteps - Your Analytics Summary"
+msgstr "Hitsteps - Seu resumo de análise"
+
+#: hitsteps.php:1043
+#: hitsteps.php:1110
+#: hitsteps.php:1171
+#: hitsteps.php:1212
+msgid "Hitsteps API code is not installed. Please open WordPress settings -> Hitsteps for instructions."
+msgstr "O código API do Hitsteps não está instalado. Abra Configurações do WordPress -> Hitsteps para instruções."
+
+#: init.cf7.php:86
+#: api.payload.php:149
+#: api.payload.php:321
+#: hitsteps.php:545
+#: init.ninjaform.php:212
+#: init.gravityform.php:63
+#: init.gravityform.php:697
+msgid "Hitsteps Analytics"
+msgstr "Análise Hitsteps"
+
+#: init.gravityform.php:392
+#: init.gravityform.php:700
+msgid "Hitsteps Base Referral"
+msgstr "Referência base do Hitsteps"
+
+#: commerce-woocommerce.php:1054
+msgid "Hitsteps Commerce has %d order event that needs attention."
+msgid_plural "Hitsteps Commerce has %d order events that need attention."
+msgstr[0] "Hitsteps Commerce tem %d evento de pedido que precisa de atenção."
+msgstr[1] "Hitsteps Commerce tem %d eventos de pedido que precisam de atenção."
+
+#: hitsteps.php:1285
+msgid "Hitsteps Live Chat Support"
+msgstr "Suporte de chat em tempo real Hitsteps"
+
+#: init.gravityform.php:703
+msgid "Hitsteps Most Recent External Referral"
+msgstr "Referência externa mais recente do Hitsteps"
+
+#: hitsteps.php:459
+msgid "Hitsteps Options"
+msgstr "Opções do Hitsteps"
+
+#: init.gravityform.php:761
+msgid "Hitsteps Recent Referral"
+msgstr "Referência recente do Hitsteps"
+
+#: hitsteps.php:1519
+msgid "Hitsteps Statistics"
+msgstr "Estatísticas do Hitsteps"
+
+#: init.ninjaform.php:87
+msgid "Hitsteps Tracker"
+msgstr "Rastreamento Hitsteps"
+
+#: hitsteps.php:3
+msgid "Hitsteps Web Analytics"
+msgstr "Hitsteps Web Analytics"
+
+#: admin-settings-page.php:273
+msgid "Hitsteps analytics dashboard preview"
+msgstr "Prévia do painel de análise do Hitsteps"
+
+#: api.payload.php:146
+#: api.payload.php:250
+#: api.payload.php:318
+msgid "Hitsteps error #%1$s: %2$s"
+msgstr "Erro do Hitsteps #%1$s: %2$s"
+
+#: admin-settings-page.php:41
+msgid "Hitsteps for WordPress"
+msgstr "Hitsteps para WordPress"
+
+#: admin-settings-page.php:275
+msgid "Hitsteps mobile apps"
+msgstr "Aplicativos móveis Hitsteps"
+
+#: hitsteps.php:1443
+msgid "Hitsteps offers a built-in live chat feature. The widget shows an online support icon when you are online and an offline message form icon when you are not online."
+msgstr "O Hitsteps oferece uma função integrada de chat em tempo real. O componente mostra um ícone de suporte online quando você está online e um formulário de mensagem offline quando você não está online."
+
+#: admin-settings-page.php:36
+msgid "Hitsteps settings"
+msgstr "Configurações do Hitsteps"
+
+#: admin-settings-page.php:57
+msgid "Hitsteps settings saved."
+msgstr "Configurações do Hitsteps salvas."
+
+#: hitsteps.php:44
+msgid "Hitsteps tracking code not shown because you're an administrator and you've configured the Hitsteps plugin to ignore administrator visits."
+msgstr "O código de rastreamento do Hitsteps não é exibido porque você é administrador e configurou o plugin Hitsteps para ignorar visitas de administradores."
+
+#: api.payload.php:102
+msgid "Hitsteps webserver is down at moment. connection couldn't established."
+msgstr "O servidor web do Hitsteps está indisponível no momento. A conexão não pôde ser estabelecida."
+
+#: api.payload.php:321
+msgid "Hitsteps: You can hide this column"
+msgstr "Hitsteps: você pode ocultar esta coluna"
+
+#: admin-settings-page.php:107
+msgid "How did you hear about Hitsteps?"
+msgstr "Como você conheceu o Hitsteps?"
+
+#: admin-settings-page.php:114
+msgid "I agree to the <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps terms</a> and <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">privacy policy</a>. I also agree to let Hitsteps send me emails about my website and service, and I want to create a Hitsteps account and get this website's API key automatically from Hitsteps servers."
+msgstr "Eu concordo com os <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">termos do Hitsteps</a> e a <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">política de privacidade</a>. Também concordo em permitir que o Hitsteps me envie e-mails sobre meu site e o serviço, e quero criar uma conta Hitsteps e obter automaticamente a chave API deste site dos servidores Hitsteps."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "IP"
+msgstr "IP"
+
+#: admin-settings-page.php:197
+msgid "Identity focus"
+msgstr "Foco de identidade"
+
+#: hitsteps.php:616
+msgid "If it is useful to you, an honest review on WordPress.org helps other site owners find it. Good or bad, we read every one."
+msgstr "Se for útil para você, uma avaliação sincera no WordPress.org ajuda outros donos de site a encontrá-lo. Boa ou ruim, lemos todas."
+
+#: admin-settings-page.php:201
+#: admin-settings-page.php:202
+msgid "Ignore administrator activity"
+msgstr "Ignorar atividade do administrador"
+
+#: init.cf7.php:127
+msgid "Insert Tag"
+msgstr "Inserir etiqueta"
+
+#: admin-settings-page.php:248
+msgid "JavaScript tracking code"
+msgstr "Código de rastreamento JavaScript"
+
+#: api.payload.php:213
+#: api.payload.php:385
+msgid "Know more about this visitor"
+msgstr "Saiba mais sobre este visitante"
+
+#: hitsteps.php:1407
+#: hitsteps.php:1758
+msgid "Language:"
+msgstr "Idioma:"
+
+#: admin-settings-page.php:298
+msgid "Leave a WordPress.org review"
+msgstr "Deixar uma avaliação no WordPress.org"
+
+#: hitsteps.php:616
+msgid "Leave a review"
+msgstr "Deixar uma avaliação"
+
+#: admin-settings-page.php:262
+msgid "Live visitor journeys and recent activity"
+msgstr "Jornadas de visitantes em tempo real e atividade recente"
+
+#: admin-settings-page.php:186
+msgid "Live visitor paths are available alongside summary, recent visitors, and map."
+msgstr "Os caminhos de visitantes em tempo real estão disponíveis junto com resumo, visitantes recentes e mapa."
+
+#: admin-settings-page.php:144
+msgid "Log in and connect"
+msgstr "Entrar e conectar"
+
+#: api.payload.php:269
+msgid "Most Recent Referral"
+msgstr "Referência mais recente"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Name"
+msgstr "Nome"
+
+#: admin-settings-page.php:103
+msgid "Nickname"
+msgstr "Apelido"
+
+#: hitsteps.php:839
+msgid "Nickname is required"
+msgstr "O apelido é obrigatório"
+
+#: hitsteps.php:1727
+#: hitsteps.php:1729
+#: hitsteps.php:1731
+#: hitsteps.php:1733
+#: hitsteps.php:1735
+#: hitsteps.php:1737
+#: hitsteps.php:1740
+#: hitsteps.php:1742
+#: hitsteps.php:1744
+#: hitsteps.php:1746
+#: hitsteps.php:1748
+#: hitsteps.php:1751
+#: hitsteps.php:1753
+#: hitsteps.php:1756
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "No"
+msgstr "Não"
+
+#: admin-settings-page.php:118
+msgid "No tracking starts until the API key is installed."
+msgstr "O rastreamento não começa até que a chave API esteja instalada."
+
+#: hitsteps.php:840
+#: hitsteps.php:862
+msgid "Nonce is invalid"
+msgstr "Token de segurança inválido"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+#: admin-settings-page.php:222
+msgid "Off"
+msgstr "Desligado"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+msgid "On"
+msgstr "Ligado"
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1241
+msgid "Online"
+msgstr "Online"
+
+#: admin-settings-page.php:263
+msgid "Online Visual visitor paths"
+msgstr "Caminhos de visitantes Online Visual"
+
+#: admin-settings-page.php:186
+#: hitsteps.php:1203
+msgid "Online Visual widget"
+msgstr "Componente Online Visual"
+
+#: admin-settings-page.php:49
+#: admin-settings-page.php:292
+msgid "Open dashboard"
+msgstr "Abrir painel"
+
+#: admin-settings-page.php:169
+msgid "Open setup guide"
+msgstr "Abrir guia de configuração"
+
+#: admin-settings-page.php:237
+msgid "Open your own site once in a private window."
+msgstr "Abra o seu próprio site uma vez em uma janela privada."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Org/ISP"
+msgstr "Org/ISP"
+
+#: admin-settings-page.php:294
+msgid "Other integrations"
+msgstr "Outras integrações"
+
+#: api.payload.php:154
+#: api.payload.php:326
+msgid "PC"
+msgstr "PC"
+
+#: admin-settings-page.php:99
+#: admin-settings-page.php:137
+msgid "Password"
+msgstr "Senha"
+
+#: hitsteps.php:838
+msgid "Password is required"
+msgstr "A senha é obrigatória"
+
+#: api.payload.php:155
+#: api.payload.php:327
+msgid "Phone"
+msgstr "Telefone"
+
+#: hitsteps.php:1453
+msgid "Please configure the Hitsteps API code in WordPress settings -> Hitsteps before using the chat widget."
+msgstr "Configure o código API do Hitsteps em Configurações do WordPress -> Hitsteps antes de usar o componente de chat."
+
+#: hitsteps.php:1799
+msgid "Please configure your Hitsteps API code in WordPress settings -> Hitsteps before using the statistics widget."
+msgstr "Configure seu código API do Hitsteps em Configurações do WordPress -> Hitsteps antes de usar o componente de estatísticas."
+
+#: init.woocommerce.php:256
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable WooCommerce email analytics."
+msgstr "Ative o código API do Hitsteps na página de configurações do WordPress para ativar análise de e-mail do WooCommerce."
+
+#: init.cf7.php:178
+#: init.ninjaform.php:68
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable contact form analytics."
+msgstr "Ative o código API do Hitsteps na página de configurações do WordPress para ativar análise de formulários de contato."
+
+#: init.gravityform.php:271
+msgid "Please install the Hitsteps API code for this feature to work. You can find it in the Hitsteps menu under Settings."
+msgstr "Instale o código API do Hitsteps para que esta função funcione. Você pode encontrá-lo no menu Hitsteps em Configurações."
+
+#: api.payload.php:117
+msgid "Please install the Hitsteps API code from the settings menu."
+msgstr "Instale o código API do Hitsteps pelo menu de configurações."
+
+#: admin-settings-page.php:197
+msgid "Prefer email"
+msgstr "Preferir e-mail"
+
+#: admin-settings-page.php:197
+msgid "Prefer name"
+msgstr "Preferir nome"
+
+#: admin-settings-page.php:241
+msgid "Read the complete WordPress setup guide"
+msgstr "Ler o guia completo de configuração do WordPress"
+
+#: hitsteps.php:5
+msgid "Real-time visitor analytics and tracking for WordPress with visitor journeys, heatmaps, live chat, WooCommerce context, and uptime alerts."
+msgstr "Análise e rastreamento de visitantes em tempo real para WordPress com jornadas de visitantes, mapas de calor, chat ao vivo, contexto WooCommerce e alertas de disponibilidade."
+
+#: admin-settings-page.php:251
+msgid "Real-time website statistics"
+msgstr "Estatísticas do site em tempo real"
+
+#: init.gravityform.php:747
+msgid "Recent Referral"
+msgstr "Referência recente"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "Recent pageviews are"
+msgstr "As visualizações recentes de páginas são"
+
+#: init.gravityform.php:199
+msgid "Recent visitor pageviews path and their referrers will be shown in email"
+msgstr "O caminho recente de páginas vistas do visitante e suas referências serão mostrados no e-mail"
+
+#: hitsteps.php:1250
+msgid "Recent visitors"
+msgstr "Visitantes recentes"
+
+#: admin-settings-page.php:181
+#: admin-settings-page.php:182
+msgid "Recent visitors widget"
+msgstr "Componente de visitantes recentes"
+
+#: admin-settings-page.php:191
+msgid "Recommended because dashboard widgets contain your private Hitsteps API key."
+msgstr "Recomendado porque os componentes do painel contêm sua chave API privada do Hitsteps."
+
+#: admin-settings-page.php:211
+msgid "Record paid order revenue and include buyer details and recent page paths in New Order emails."
+msgstr "Registrar receita de pedidos pagos e incluir detalhes do comprador e caminhos recentes de páginas nos e-mails de novos pedidos."
+
+#: admin-settings-page.php:216
+msgid "Record successful supported form submissions and add visitor details to notifications. Contact Form 7, Ninja Forms, and Gravity Forms can enable Hitsteps in their builders."
+msgstr "Registrar envios bem-sucedidos de formulários compatíveis e adicionar detalhes do visitante às notificações. Contact Form 7, Ninja Forms e Gravity Forms podem ativar o Hitsteps em seus construtores de formulários."
+
+#: admin-settings-page.php:227
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#: admin-settings-page.php:42
+msgid "See who is on your site right now"
+msgstr "Veja quem está no seu site agora mesmo"
+
+#: hitsteps.php:1860
+msgid "Settings"
+msgstr "Configurações"
+
+#: hitsteps.php:1733
+msgid "Show New Visitors Count for Today"
+msgstr "Mostrar contagem de novos visitantes de hoje"
+
+#: hitsteps.php:1744
+msgid "Show New Visitors Count for Yesterday"
+msgstr "Mostrar contagem de novos visitantes de ontem"
+
+#: hitsteps.php:1737
+msgid "Show New Visits % Today"
+msgstr "Mostrar percentual de novas visitas de hoje"
+
+#: hitsteps.php:1748
+msgid "Show New Visits % Yesterday"
+msgstr "Mostrar percentual de novas visitas de ontem"
+
+#: hitsteps.php:1731
+msgid "Show Pageviews Today"
+msgstr "Mostrar visualizações de páginas hoje"
+
+#: hitsteps.php:1742
+msgid "Show Pageviews Yesterday"
+msgstr "Mostrar visualizações de páginas ontem"
+
+#: hitsteps.php:1735
+msgid "Show Returning Visitors Today"
+msgstr "Mostrar visitantes recorrentes hoje"
+
+#: hitsteps.php:1746
+msgid "Show Returning Visitors Yesterday"
+msgstr "Mostrar visitantes recorrentes ontem"
+
+#: hitsteps.php:1751
+msgid "Show Total Pageviews"
+msgstr "Mostrar total de visualizações de páginas"
+
+#: hitsteps.php:1753
+msgid "Show Total Visits"
+msgstr "Mostrar total de visitas"
+
+#: init.gravityform.php:221
+msgid "Show Visitor Base"
+msgstr "Mostrar base do visitante"
+
+#: init.gravityform.php:144
+msgid "Show Visitor IP and Details"
+msgstr "Mostrar IP e detalhes do visitante"
+
+#: init.gravityform.php:259
+msgid "Show Visitor Link"
+msgstr "Mostrar link do visitante"
+
+#: init.gravityform.php:184
+msgid "Show Visitor Path"
+msgstr "Mostrar caminho do visitante"
+
+#: hitsteps.php:1729
+msgid "Show Visits Today"
+msgstr "Mostrar visitas hoje"
+
+#: hitsteps.php:1740
+msgid "Show Vists Yesterday"
+msgstr "Mostrar visitas ontem"
+
+#: hitsteps.php:1727
+msgid "Show online counts"
+msgstr "Mostrar contagens online"
+
+#: admin-settings-page.php:181
+msgid "Show recent visitor activity on the WordPress dashboard."
+msgstr "Mostrar atividade recente de visitantes no painel do WordPress."
+
+#: admin-settings-page.php:176
+msgid "Show the Hitsteps analytics summary on the WordPress dashboard."
+msgstr "Mostrar o resumo da análise Hitsteps no painel do WordPress."
+
+#: api.payload.php:156
+#: api.payload.php:328
+msgid "Tablet"
+msgstr "Tablet"
+
+#: hitsteps.php:900
+msgid "The Hitsteps registration service returned an invalid API code."
+msgstr "O serviço de registro do Hitsteps retornou um código API inválido."
+
+#: init.gravityform.php:109
+#: init.gravityform.php:431
+#: init.gravityform.php:800
+msgid "This label is only for your reference on this page. Visitors will not see it."
+msgstr "Este rótulo é apenas para sua referência nesta página. Os visitantes não o verão."
+
+#: hitsteps.php:1724
+msgid "This widget lets you show visitor statistics publicly in your sidebar."
+msgstr "Este componente permite mostrar estatísticas de visitantes publicamente na barra lateral."
+
+#: admin-settings-page.php:233
+msgid "Three steps to your first live visit"
+msgstr "Três passos até sua primeira visita em tempo real"
+
+#: hitsteps.php:1403
+#: hitsteps.php:1721
+msgid "Title:"
+msgstr "Título:"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "To"
+msgstr "Para"
+
+#: init.cf7.php:113
+msgid "To use the value input through this field in a mail field, you need to insert the corresponding mail-tag %s into the field on the Mail tab."
+msgstr "Para usar o valor inserido por este campo em um campo de e-mail, você precisa inserir a etiqueta de e-mail correspondente %s no campo da aba E-mail."
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1242
+msgid "Today"
+msgstr "Hoje"
+
+#: admin-settings-page.php:57
+msgid "Tracking is connected and your dashboard widgets are ready."
+msgstr "O rastreamento está conectado e seus componentes do painel estão prontos."
+
+#: admin-settings-page.php:246
+msgid "Tracking non-WordPress pages?"
+msgstr "Rastreando páginas fora do WordPress?"
+
+#: welcome-demo.php:25
+msgid "Try Godview with example data"
+msgstr "Experimente o Godview com dados de exemplo"
+
+#: hitsteps.php:1756
+msgid "Use Custom Theme?"
+msgstr "Usar tema personalizado?"
+
+#: admin-settings-page.php:196
+msgid "Use logged-in names or comment emails to recognize visitors when permitted."
+msgstr "Use nomes de usuários conectados ou e-mails de comentários para reconhecer visitantes quando permitido."
+
+#: admin-settings-page.php:201
+msgid "Use the dashboard cookie method to keep administrator visits out of reports."
+msgstr "Use o método de cookie do painel para manter visitas de administradores fora dos relatórios."
+
+#: admin-settings-page.php:246
+msgid "Use this snippet only on pages that are not already covered by this WordPress plugin."
+msgstr "Use este trecho apenas em páginas que ainda não estejam cobertas por este plugin do WordPress."
+
+#: init.gravityform.php:159
+msgid "Visitor IP, ISP, Name and details will be shown in email"
+msgstr "IP, ISP, nome e detalhes do visitante serão mostrados no e-mail"
+
+#: init.gravityform.php:236
+msgid "Visitor first landing time, landing page and landing referrer will be shown"
+msgstr "O horário da primeira chegada do visitante, a página de entrada e a origem de referência inicial serão mostrados"
+
+#: admin-settings-page.php:196
+#: admin-settings-page.php:197
+msgid "Visitor identity"
+msgstr "Identidade do visitante"
+
+#: admin-settings-page.php:264
+msgid "Visitor map and traffic context"
+msgstr "Mapa de visitantes e contexto de tráfego"
+
+#: admin-settings-page.php:221
+#: admin-settings-page.php:222
+msgid "Visitor map widget"
+msgstr "Componente de mapa de visitantes"
+
+#: hitsteps.php:1243
+msgid "Visitors Map"
+msgstr "Mapa de visitantes"
+
+#: admin-settings-page.php:164
+msgid "Website API key"
+msgstr "Chave API do site"
+
+#: admin-settings-page.php:159
+msgid "Website connection"
+msgstr "Conexão do site"
+
+#: hitsteps.php:513
+#: hitsteps.php:561
+msgid "Website last 48 hours pageviews graph"
+msgstr "Gráfico de visualizações de páginas das últimas 48 horas"
+
+#: hitsteps.php:1443
+msgid "What is this widget?"
+msgstr "O que é este componente?"
+
+#: admin-settings-page.php:259
+msgid "What you get"
+msgstr "O que você recebe"
+
+#: admin-settings-page.php:212
+msgid "WooCommerce context"
+msgstr "Contexto do WooCommerce"
+
+#: admin-settings-page.php:266
+msgid "WooCommerce revenue and form conversions"
+msgstr "Receita do WooCommerce e conversões de formulários"
+
+#: admin-settings-page.php:211
+msgid "WooCommerce revenue and visitor context"
+msgstr "Receita do WooCommerce e contexto do visitante"
+
+#: admin-settings-page.php:291
+msgid "WordPress setup guide"
+msgstr "Guia de configuração do WordPress"
+
+#: hitsteps.php:1726
+#: hitsteps.php:1728
+#: hitsteps.php:1730
+#: hitsteps.php:1732
+#: hitsteps.php:1734
+#: hitsteps.php:1736
+#: hitsteps.php:1739
+#: hitsteps.php:1741
+#: hitsteps.php:1743
+#: hitsteps.php:1745
+#: hitsteps.php:1747
+#: hitsteps.php:1750
+#: hitsteps.php:1752
+#: hitsteps.php:1755
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "Yes"
+msgstr "Sim"
+
+#: hitsteps.php:834
+msgid "You need to accept the terms and conditions."
+msgstr "Você precisa aceitar os termos e condições."
+
+#: hitsteps.php:1044
+#: hitsteps.php:1111
+#: hitsteps.php:1172
+#: hitsteps.php:1213
+msgid "You need a Hitsteps account to get an API key. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "Você precisa de uma conta no Hitsteps para obter uma chave API. Comece um teste grátis de 7 dias. Cancele quando quiser antes do fim."
+
+#: admin-settings-page.php:160
+msgid "Your API key is installed. You can replace it here if this WordPress site should report to another Hitsteps website."
+msgstr "Sua chave API está instalada. Você pode substituí-la aqui se este site WordPress deve reportar para outro site Hitsteps."
+
+#: hitsteps.php:1405
+#: hitsteps.php:1722
+msgid "Your Comment:"
+msgstr "Seu comentário:"
+
+#: hitsteps.php:1025
+#: hitsteps.php:1095
+#: hitsteps.php:1156
+#: hitsteps.php:1206
+msgid "Your browser cannot show our widget iframe. Please open the Hitsteps dashboard manually."
+msgstr "Seu navegador não pode mostrar o quadro incorporado do nosso componente. Abra o painel do Hitsteps manualmente."
+
+#: hitsteps.php:1445
+msgid "can notify you about incoming messages and let you chat with visitors."
+msgstr "pode avisar você sobre mensagens recebidas e permitir que converse com visitantes."
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "from"
+msgstr "de"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "landed on"
+msgstr "chegou em"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "minutes"
+msgstr "minutos"
+
+#: api.payload.php:353
+msgid "more than"
+msgstr "mais de"
+
+#: api.payload.php:352
+msgid "more than 50"
+msgstr "mais de 50"
+
+#: hitsteps.php:1445
+msgid "or"
+msgstr "ou"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "pages, result in spending"
+msgstr "páginas, resultando em tempo gasto de"
+
+#: admin-settings-page.php:251
+msgid "real-time web visitor analytics and chat support"
+msgstr "Análise de visitantes web em tempo real e suporte por chat"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "visited"
+msgstr "visitou"
+
+#: admin-settings-page.php:152
+msgid "Start your 7-day Pro trial on hitsteps.com"
+msgstr "Comece seu teste Pro de 7 dias em hitsteps.com"
+
+#: wordpress-expired-notice.php:116
+msgid "Hitsteps is installed on this site but is not recording visits."
+msgstr "O Hitsteps está instalado neste site, mas não está registrando visitas."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate your Hitsteps plan to see your visitors, live activity and reports again."
+msgstr "Reative seu plano do Hitsteps para ver de novo seus visitantes, a atividade ao vivo e os relatórios."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate Hitsteps"
+msgstr "Reativar o Hitsteps"
+
+#: wordpress-expired-notice.php:116
+#, php-format
+msgid "No longer using Hitsteps? You can remove it on the %1$sPlugins%2$s screen."
+msgstr "Não usa mais o Hitsteps? Você pode removê-lo na tela %1$sPlugins%2$s."
+
+#: admin-settings-page.php:169
+msgid "Connected, but not recording visits"
+msgstr "Conectado, mas não está registrando visitas"
+
+
+#: admin-settings-page.php:177
+msgid "API key not recognized"
+msgstr "Chave API não reconhecida"
+
+#: admin-settings-page.php:177
+msgid "API key incomplete"
+msgstr "Chave API incompleta"
+
+#: admin-settings-page.php:61
+msgid "We couldn't find a Hitsteps website for this API key, so no visits are recorded yet. Copy the API key from your website settings in Hitsteps and paste it again."
+msgstr "Não encontramos um site no Hitsteps para esta chave API, então ainda não há visitas registradas. Copie a chave API nas configurações do seu site no Hitsteps e cole-a novamente."
+
+#: admin-settings-page.php:61
+msgid "This is only the first part of your API key. Paste the full 37-character key from your website settings in Hitsteps to see your visitor stats in WordPress."
+msgstr "Esta é só a primeira parte da sua chave API. Cole a chave completa de 37 caracteres das configurações do seu site no Hitsteps para ver as estatísticas de visitantes no WordPress."
+
+#: admin-settings-page.php:199
+msgid "Show daily pageviews graph in post, page and product lists"
+msgstr "Mostrar o gráfico de visualizações de página diárias nas listas de posts, páginas e produtos"
+
+#: admin-settings-page.php:207
+msgid "Show the last 48 hours pageviews graph in the WordPress admin bar"
+msgstr "Mostrar o gráfico de visualizações de página das últimas 48 horas na barra de administração do WordPress"
+
+#: wordpress-trial-banner.php:122
+msgid "One step left"
+msgstr "Falta só um passo"
+
+#: wordpress-trial-banner.php:123
+msgid "Choose your plan and add a card to start your 7-day free trial. You won't be charged during the trial."
+msgstr "Escolha seu plano e adicione um cartão para começar seu teste grátis de 7 dias. Você não será cobrado durante o teste."
+
+#: wordpress-trial-banner.php:124
+msgid "Account created"
+msgstr "Conta criada"
+
+#: wordpress-trial-banner.php:124
+msgid "Tracking code installed"
+msgstr "Código de rastreamento instalado"
+
+#: wordpress-trial-banner.php:126
+msgid "Choose plan and start trial"
+msgstr "Escolher plano e começar o teste"

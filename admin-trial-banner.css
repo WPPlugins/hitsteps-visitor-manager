@@ -1,0 +1,117 @@
+/* HIT-19001: "One step left" trial banner (Dashboard and Settings > Hitsteps only). */
+#hitsteps-trial-banner.notice {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px 20px;
+	margin: 16px 0 20px;
+	padding: 20px 24px;
+	border: 0;
+	border-radius: 8px;
+	background: #18245c;
+	background: linear-gradient(110deg, #101a45 0%, #18245c 55%, #1f3a8a 100%);
+	box-shadow: 0 6px 18px rgba(16, 26, 69, 0.18);
+	color: #ffffff;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-mark {
+	flex: 0 0 auto;
+	width: 48px;
+	height: 48px;
+	padding: 4px;
+	border-radius: 12px;
+	background: #ffffff;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-text {
+	flex: 1 1 320px;
+	min-width: 0;
+}
+
+/* The ID keeps these colours above Settings > Hitsteps' own ".hs-notices > .notice p" rule. */
+#hitsteps-trial-banner p {
+	margin: 0;
+	padding: 0;
+	color: #ffffff;
+}
+
+#hitsteps-trial-banner .hitsteps-trial-banner-title {
+	font-size: 15px;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+#hitsteps-trial-banner .hitsteps-trial-banner-body {
+	margin-top: 2px;
+	max-width: 640px;
+	font-size: 14px;
+	line-height: 1.55;
+	color: #e6ebff;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-done {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 18px;
+	margin: 8px 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: 13px;
+	color: #c9d3f5;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-done li {
+	margin: 0;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-done li::before {
+	content: "\2713";
+	margin-right: 6px;
+	color: #6ee7a8;
+	font-weight: 700;
+}
+
+.rtl .hitsteps-trial-banner .hitsteps-trial-banner-done li::before {
+	margin-right: 0;
+	margin-left: 6px;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-action {
+	flex: 0 0 auto;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-action .button-primary {
+	min-height: 40px;
+	padding: 0 18px;
+	border-color: #3858e9;
+	border-radius: 6px;
+	background: #3858e9;
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 38px;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-action .button-primary:hover,
+.hitsteps-trial-banner .hitsteps-trial-banner-action .button-primary:focus {
+	border-color: #ffffff;
+	background: #2a46c8;
+	color: #ffffff;
+}
+
+.hitsteps-trial-banner .hitsteps-trial-banner-action .button-primary:focus {
+	box-shadow: 0 0 0 2px #18245c, 0 0 0 4px #ffffff;
+	outline: 2px solid transparent;
+}
+
+@media screen and (max-width: 782px) {
+	#hitsteps-trial-banner.notice {
+		padding: 16px;
+	}
+
+	.hitsteps-trial-banner .hitsteps-trial-banner-action,
+	.hitsteps-trial-banner .hitsteps-trial-banner-action .button-primary {
+		width: 100%;
+		text-align: center;
+	}
+}

@@ -1,0 +1,1051 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hitsteps Web Analytics\n"
+"Report-Msgid-Bugs-To: https://www.hitsteps.com/contact.php\n"
+"POT-Creation-Date: 2026-08-30 00:00+0000\n"
+"PO-Revision-Date: 2026-08-30 00:00+0000\n"
+"Last-Translator: Hitsteps <support@hitsteps.com>\n"
+"Language-Team: Hitsteps\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hitsteps-visitor-manager\n"
+
+#: hitsteps.php:954
+msgid "<h2>Nonce is not valid.</h2>"
+msgstr "<h2>Güvenlik belirteci geçerli değil.</h2>"
+
+#: hitsteps.php:949
+msgid "<h2>The API code you entered is not valid. You can find your API code in the Hitsteps dashboard settings.</h2>"
+msgstr "<h2>Girdiğiniz API kodu geçerli değil. API kodunuzu Hitsteps pano ayarlarında bulabilirsiniz.</h2>"
+
+#: hitsteps.php:935
+msgid "<h2>You have entered javascript tracking code. Please use API code instead.</h2>"
+msgstr "<h2>JavaScript izleme kodu girdiniz. Lütfen bunun yerine API kodunu kullanın.</h2>"
+
+#: hitsteps.php:638
+msgid "Add your <a href=\"%1$s\">Hitsteps API key</a> to start tracking visitors and unlock live analytics in WordPress."
+msgstr "Ziyaretçileri izlemeye başlamak ve WordPress içinde gerçek zamanlı analizi açmak için <a href=\"%1$s\">Hitsteps API anahtarınızı</a> ekleyin."
+
+#: admin-settings-page.php:191
+#: admin-settings-page.php:192
+msgid "Administrator-only widgets"
+msgstr "Yalnızca yönetici modülleri"
+
+#: admin-settings-page.php:173
+msgid "Advanced settings"
+msgstr "Gelişmiş ayarlar"
+
+#: admin-settings-page.php:160
+msgid "Already have a website in Hitsteps? Paste its API key below instead of using automatic connection."
+msgstr "Hitsteps’te zaten bir web siteniz var mı? Otomatik bağlantı yerine API anahtarını aşağıya yapıştırın."
+
+#: admin-settings-page.php:278
+msgid "App Store"
+msgstr "App Store"
+
+#: hitsteps.php:1408
+#: hitsteps.php:1759
+msgid "Auto-Detect"
+msgstr "Otomatik algıla"
+
+#: hitsteps.php:835
+#: hitsteps.php:860
+msgid "Cannot find your website address"
+msgstr "Web sitesi adresiniz bulunamıyor"
+
+#: hitsteps.php:836
+#: hitsteps.php:861
+msgid "Cannot find your website name"
+msgstr "Web sitesi adınız bulunamıyor"
+
+#: admin-settings-page.php:77
+msgid "Choose how to connect"
+msgstr "Nasıl bağlanacağınızı seçin"
+
+#: admin-settings-page.php:221
+msgid "Choose the map shown on the WordPress dashboard."
+msgstr "WordPress panosunda gösterilecek haritayı seçin."
+
+#: hitsteps.php:1445
+msgid "Chrome extension"
+msgstr "Chrome uzantısı"
+
+#: admin-settings-page.php:236
+msgid "Click \"Create account and connect\" (or log in)."
+msgstr "\"Hesap oluştur ve bağlan\" düğmesine tıklayın (veya giriş yapın)."
+
+#: admin-settings-page.php:238
+msgid "Come back and open the dashboard: your visit shows as a live visitor."
+msgstr "Geri dönüp panoyu açın: ziyaretiniz canlı ziyaretçi olarak görünür."
+
+#: hitsteps.php:638
+msgid "Connect Hitsteps Analytics."
+msgstr "Hitsteps analizini bağlayın."
+
+#: admin-settings-page.php:73
+msgid "Connect Hitsteps automatically"
+msgstr "Hitsteps’i otomatik bağla"
+
+#: admin-settings-page.php:159
+msgid "Connect with an API key"
+msgstr "API anahtarıyla bağlan"
+
+#: admin-settings-page.php:43
+msgid "Connect your site in one step. Create your account below and Hitsteps installs the tracking for you. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "Sitenizi tek adımda bağlayın. Aşağıdan hesabınızı oluşturun, izleme kodunu Hitsteps sizin için kursun. 7 günlük ücretsiz denemenizi başlatın. Bitmeden önce istediğiniz zaman iptal edin."
+
+#: admin-settings-page.php:57
+msgid "Connect your site to start tracking."
+msgstr "İzlemeyi başlatmak için sitenizi bağlayın."
+
+#: admin-settings-page.php:163
+msgid "Connected and tracking"
+msgstr "Bağlandı ve izliyor"
+
+#: admin-settings-page.php:295
+msgid "Contact support"
+msgstr "Destekle iletişime geç"
+
+#: admin-settings-page.php:293
+msgid "Contact-form analytics"
+msgstr "İletişim formu analizi"
+
+#: admin-settings-page.php:217
+msgid "Contact-form context"
+msgstr "İletişim formu bağlamı"
+
+#: init.gravityform.php:293
+msgid "Contain a link to click and view visitor profile in web dashboard"
+msgstr "Web panosunda ziyaretçi profilini açmak için bir bağlantı içerir"
+
+#: admin-settings-page.php:206
+msgid "Count clicks so Hitsteps can build heatmaps and page interaction reports."
+msgstr "Hitsteps’in ısı haritaları ve sayfa etkileşim raporları oluşturabilmesi için tıklamaları sayın."
+
+#: admin-settings-page.php:74
+msgid "Create an account, or log in to the one you have. We install the API key for you: no code and no theme edits."
+msgstr "Bir hesap oluşturun veya mevcut hesabınızla giriş yapın. API anahtarını sizin için biz kuruyoruz: kod yok, tema düzenlemesi yok."
+
+#: admin-settings-page.php:78
+msgid "Create account"
+msgstr "Hesap oluştur"
+
+#: admin-settings-page.php:119
+msgid "Create account and connect"
+msgstr "Hesap oluştur ve bağlan"
+
+#: hitsteps.php:1441
+msgid "Custom Offline Icon: (optional)"
+msgstr "Özel çevrimdışı simge: (isteğe bağlı)"
+
+#: hitsteps.php:1439
+msgid "Custom Online Icon: (optional)"
+msgstr "Özel çevrimiçi simge: (isteğe bağlı)"
+
+#: hitsteps.php:1904
+msgid "Daily Pageviews"
+msgstr "Günlük sayfa görüntülemeleri"
+
+#: admin-settings-page.php:176
+#: admin-settings-page.php:177
+msgid "Dashboard summary"
+msgstr "Pano özeti"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Device"
+msgstr "Cihaz"
+
+#: api.payload.php:196
+#: api.payload.php:368
+msgid "Direct"
+msgstr "Doğrudan"
+
+#: init.cf7.php:110
+#: init.ninjaform.php:124
+msgid "Disable Visitor Base Visits"
+msgstr "Ziyaretçi tabanını devre dışı bırak"
+
+#: init.cf7.php:107
+#: init.ninjaform.php:120
+msgid "Disable Visitor IP, Name, ISP and Country information"
+msgstr "Ziyaretçi IP, ad, ISP ve ülke bilgisini devre dışı bırak"
+
+#: init.cf7.php:109
+#: init.ninjaform.php:123
+msgid "Disable Visitor More Information Link"
+msgstr "Ziyaretçi daha fazla bilgi bağlantısını devre dışı bırak"
+
+#: init.cf7.php:108
+#: init.ninjaform.php:122
+msgid "Disable Visitor Viewed Pages Path"
+msgstr "Ziyaretçinin görüntülediği sayfa yolunu devre dışı bırak"
+
+#: hitsteps.php:616
+msgid "Dismiss"
+msgstr "Kapat"
+
+#: admin-settings-page.php:276
+msgid "Download Hitsteps on the App Store"
+msgstr "Hitsteps’i App Store’dan indirin"
+
+#: admin-settings-page.php:278
+msgid "Download on the"
+msgstr "Şuradan indirin:"
+
+#: admin-settings-page.php:95
+#: admin-settings-page.php:133
+msgid "Email"
+msgstr "E-posta"
+
+#: hitsteps.php:837
+msgid "Email address is required"
+msgstr "E-posta adresi gerekli"
+
+#: admin-settings-page.php:187
+msgid "Enabled"
+msgstr "Etkin"
+
+#: admin-settings-page.php:298
+#: hitsteps.php:616
+msgid "Enjoying Hitsteps?"
+msgstr "Hitsteps’i beğeniyor musunuz?"
+
+#: admin-settings-page.php:166
+msgid "Enter your website's Hitsteps API key"
+msgstr "Web sitenizin Hitsteps API anahtarını girin"
+
+#: admin-settings-page.php:79
+msgid "Existing account"
+msgstr "Mevcut hesap"
+
+#: welcome-demo.php:24
+msgid "Explore a made-up shop with example visitors. No signup needed. This demo does not show traffic from your website."
+msgstr "Hayali bir mağazayı örnek ziyaretçilerle keşfedin. Kayıt gerekmez. Bu demo, web sitenizin trafiğini göstermez."
+
+#: admin-settings-page.php:167
+msgid "Find API key"
+msgstr "API anahtarını bul"
+
+#: admin-settings-page.php:169
+msgid "Find the key under Tracking Code in your Hitsteps website settings. Each website has its own key."
+msgstr "Anahtarı Hitsteps web sitesi ayarlarınızda İzleme Kodu altında bulun. Her web sitesinin kendi anahtarı vardır."
+
+#: hitsteps.php:1445
+msgid "Firefox add-on"
+msgstr "Firefox eklentisi"
+
+#: api.payload.php:260
+msgid "First Visited From"
+msgstr "İlk ziyaret kaynağı"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "First visited"
+msgstr "İlk ziyaret"
+
+#: admin-settings-page.php:143
+msgid "Forgot password?"
+msgstr "Şifrenizi mi unuttunuz?"
+
+#: admin-settings-page.php:216
+msgid "Form conversions and visitor context"
+msgstr "Form dönüşümleri ve ziyaretçi bağlamı"
+
+#: api.payload.php:158
+#: api.payload.php:199
+#: api.payload.php:330
+#: api.payload.php:371
+msgid "From"
+msgstr "Kimden"
+
+#: admin-settings-page.php:280
+msgid "Get Hitsteps on Google Play"
+msgstr "Hitsteps’i Google Play’den alın"
+
+#: admin-settings-page.php:282
+msgid "Get it on"
+msgstr "Şuradan alın:"
+
+#: admin-settings-page.php:282
+msgid "Google Play"
+msgstr "Google Play"
+
+#: init.gravityform.php:48
+msgid "HS Analytics"
+msgstr "HS Analytics"
+
+#: init.gravityform.php:378
+msgid "HS Base Ref"
+msgstr "HS ilk yönlendirme"
+
+#: admin-settings-page.php:206
+#: admin-settings-page.php:207
+#: admin-settings-page.php:265
+msgid "Heatmaps and Page Analysis"
+msgstr "Isı haritaları ve sayfa analizi"
+
+#: admin-settings-page.php:288
+msgid "Help and resources"
+msgstr "Yardım ve kaynaklar"
+
+#: hitsteps.php:6
+#: hitsteps.php:459
+msgid "Hitsteps"
+msgstr "Hitsteps"
+
+#: hitsteps.php:1233
+msgid "Hitsteps - Your Analytics Summary"
+msgstr "Hitsteps - Analiz özetiniz"
+
+#: hitsteps.php:1043
+#: hitsteps.php:1110
+#: hitsteps.php:1171
+#: hitsteps.php:1212
+msgid "Hitsteps API code is not installed. Please open WordPress settings -> Hitsteps for instructions."
+msgstr "Hitsteps API kodu kurulu değil. Talimatlar için WordPress Ayarları -> Hitsteps’i açın."
+
+#: init.cf7.php:86
+#: api.payload.php:149
+#: api.payload.php:321
+#: hitsteps.php:545
+#: init.ninjaform.php:212
+#: init.gravityform.php:63
+#: init.gravityform.php:697
+msgid "Hitsteps Analytics"
+msgstr "Hitsteps analizi"
+
+#: init.gravityform.php:392
+#: init.gravityform.php:700
+msgid "Hitsteps Base Referral"
+msgstr "Hitsteps temel yönlendirmesi"
+
+#: commerce-woocommerce.php:1054
+msgid "Hitsteps Commerce has %d order event that needs attention."
+msgid_plural "Hitsteps Commerce has %d order events that need attention."
+msgstr[0] "Hitsteps Commerce üzerinde dikkat gerektiren %d sipariş olayı var."
+
+#: hitsteps.php:1285
+msgid "Hitsteps Live Chat Support"
+msgstr "Hitsteps gerçek zamanlı sohbet desteği"
+
+#: init.gravityform.php:703
+msgid "Hitsteps Most Recent External Referral"
+msgstr "Hitsteps en yeni harici yönlendirmesi"
+
+#: hitsteps.php:459
+msgid "Hitsteps Options"
+msgstr "Hitsteps seçenekleri"
+
+#: init.gravityform.php:761
+msgid "Hitsteps Recent Referral"
+msgstr "Hitsteps son yönlendirme"
+
+#: hitsteps.php:1519
+msgid "Hitsteps Statistics"
+msgstr "Hitsteps istatistikleri"
+
+#: init.ninjaform.php:87
+msgid "Hitsteps Tracker"
+msgstr "Hitsteps izleme"
+
+#: hitsteps.php:3
+msgid "Hitsteps Web Analytics"
+msgstr "Hitsteps Web Analytics"
+
+#: admin-settings-page.php:273
+msgid "Hitsteps analytics dashboard preview"
+msgstr "Hitsteps analiz panosu önizlemesi"
+
+#: api.payload.php:146
+#: api.payload.php:250
+#: api.payload.php:318
+msgid "Hitsteps error #%1$s: %2$s"
+msgstr "Hitsteps hatası #%1$s: %2$s"
+
+#: admin-settings-page.php:41
+msgid "Hitsteps for WordPress"
+msgstr "WordPress için Hitsteps"
+
+#: admin-settings-page.php:275
+msgid "Hitsteps mobile apps"
+msgstr "Hitsteps mobil uygulamaları"
+
+#: hitsteps.php:1443
+msgid "Hitsteps offers a built-in live chat feature. The widget shows an online support icon when you are online and an offline message form icon when you are not online."
+msgstr "Hitsteps yerleşik bir gerçek zamanlı sohbet özelliği sunar. Modül, çevrimiçi olduğunuzda çevrimiçi destek simgesi, çevrimiçi olmadığınızda ise çevrimdışı mesaj formu gösterir."
+
+#: admin-settings-page.php:36
+msgid "Hitsteps settings"
+msgstr "Hitsteps ayarları"
+
+#: admin-settings-page.php:57
+msgid "Hitsteps settings saved."
+msgstr "Hitsteps ayarları kaydedildi."
+
+#: hitsteps.php:44
+msgid "Hitsteps tracking code not shown because you're an administrator and you've configured the Hitsteps plugin to ignore administrator visits."
+msgstr "Yönetici olduğunuz ve Hitsteps eklentisini yönetici ziyaretlerini yok sayacak şekilde yapılandırdığınız için Hitsteps izleme kodu gösterilmiyor."
+
+#: api.payload.php:102
+msgid "Hitsteps webserver is down at moment. connection couldn't established."
+msgstr "Hitsteps web sunucusu şu anda kullanılamıyor. Bağlantı kurulamadı."
+
+#: api.payload.php:321
+msgid "Hitsteps: You can hide this column"
+msgstr "Hitsteps: Bu sütunu gizleyebilirsiniz"
+
+#: admin-settings-page.php:107
+msgid "How did you hear about Hitsteps?"
+msgstr "Hitsteps’i nasıl duydunuz?"
+
+#: admin-settings-page.php:114
+msgid "I agree to the <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps terms</a> and <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">privacy policy</a>. I also agree to let Hitsteps send me emails about my website and service, and I want to create a Hitsteps account and get this website's API key automatically from Hitsteps servers."
+msgstr "<a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps şartlarını</a> ve <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">gizlilik politikasını</a> kabul ediyorum. Ayrıca Hitsteps’in bana web sitem ve hizmet hakkında e-posta göndermesine izin veriyorum; bir Hitsteps hesabı oluşturmak ve bu web sitesinin API anahtarını Hitsteps sunucularından otomatik olarak almak istiyorum."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "IP"
+msgstr "IP"
+
+#: admin-settings-page.php:197
+msgid "Identity focus"
+msgstr "Kimlik odağı"
+
+#: hitsteps.php:616
+msgid "If it is useful to you, an honest review on WordPress.org helps other site owners find it. Good or bad, we read every one."
+msgstr "Size yararlıysa, WordPress.org'da yazacağınız dürüst bir yorum diğer site sahiplerinin onu bulmasına yardımcı olur. İyi ya da kötü, hepsini okuruz."
+
+#: admin-settings-page.php:201
+#: admin-settings-page.php:202
+msgid "Ignore administrator activity"
+msgstr "Yönetici etkinliğini yok say"
+
+#: init.cf7.php:127
+msgid "Insert Tag"
+msgstr "Etiket ekle"
+
+#: admin-settings-page.php:248
+msgid "JavaScript tracking code"
+msgstr "JavaScript izleme kodu"
+
+#: api.payload.php:213
+#: api.payload.php:385
+msgid "Know more about this visitor"
+msgstr "Bu ziyaretçi hakkında daha fazla bilgi alın"
+
+#: hitsteps.php:1407
+#: hitsteps.php:1758
+msgid "Language:"
+msgstr "Dil:"
+
+#: admin-settings-page.php:298
+msgid "Leave a WordPress.org review"
+msgstr "WordPress.org’da değerlendirme bırak"
+
+#: hitsteps.php:616
+msgid "Leave a review"
+msgstr "Yorum bırakın"
+
+#: admin-settings-page.php:262
+msgid "Live visitor journeys and recent activity"
+msgstr "Gerçek zamanlı ziyaretçi yolculukları ve son etkinlik"
+
+#: admin-settings-page.php:186
+msgid "Live visitor paths are available alongside summary, recent visitors, and map."
+msgstr "Gerçek zamanlı ziyaretçi yolları özet, son ziyaretçiler ve harita ile birlikte kullanılabilir."
+
+#: admin-settings-page.php:144
+msgid "Log in and connect"
+msgstr "Giriş yap ve bağlan"
+
+#: api.payload.php:269
+msgid "Most Recent Referral"
+msgstr "En son yönlendirme"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Name"
+msgstr "Ad"
+
+#: admin-settings-page.php:103
+msgid "Nickname"
+msgstr "Takma ad"
+
+#: hitsteps.php:839
+msgid "Nickname is required"
+msgstr "Takma ad gerekli"
+
+#: hitsteps.php:1727
+#: hitsteps.php:1729
+#: hitsteps.php:1731
+#: hitsteps.php:1733
+#: hitsteps.php:1735
+#: hitsteps.php:1737
+#: hitsteps.php:1740
+#: hitsteps.php:1742
+#: hitsteps.php:1744
+#: hitsteps.php:1746
+#: hitsteps.php:1748
+#: hitsteps.php:1751
+#: hitsteps.php:1753
+#: hitsteps.php:1756
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "No"
+msgstr "Hayır"
+
+#: admin-settings-page.php:118
+msgid "No tracking starts until the API key is installed."
+msgstr "API anahtarı kurulana kadar izleme başlamaz."
+
+#: hitsteps.php:840
+#: hitsteps.php:862
+msgid "Nonce is invalid"
+msgstr "Güvenlik belirteci geçersiz"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+#: admin-settings-page.php:222
+msgid "Off"
+msgstr "Kapalı"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+msgid "On"
+msgstr "Açık"
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1241
+msgid "Online"
+msgstr "Çevrimiçi"
+
+#: admin-settings-page.php:263
+msgid "Online Visual visitor paths"
+msgstr "Online Visual ziyaretçi yolları"
+
+#: admin-settings-page.php:186
+#: hitsteps.php:1203
+msgid "Online Visual widget"
+msgstr "Online Visual modülü"
+
+#: admin-settings-page.php:49
+#: admin-settings-page.php:292
+msgid "Open dashboard"
+msgstr "Panoyu aç"
+
+#: admin-settings-page.php:169
+msgid "Open setup guide"
+msgstr "Kurulum kılavuzunu aç"
+
+#: admin-settings-page.php:237
+msgid "Open your own site once in a private window."
+msgstr "Kendi sitenizi bir kez gizli pencerede açın."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Org/ISP"
+msgstr "Org/ISP"
+
+#: admin-settings-page.php:294
+msgid "Other integrations"
+msgstr "Diğer entegrasyonlar"
+
+#: api.payload.php:154
+#: api.payload.php:326
+msgid "PC"
+msgstr "PC"
+
+#: admin-settings-page.php:99
+#: admin-settings-page.php:137
+msgid "Password"
+msgstr "Şifre"
+
+#: hitsteps.php:838
+msgid "Password is required"
+msgstr "Şifre gerekli"
+
+#: api.payload.php:155
+#: api.payload.php:327
+msgid "Phone"
+msgstr "Telefon"
+
+#: hitsteps.php:1453
+msgid "Please configure the Hitsteps API code in WordPress settings -> Hitsteps before using the chat widget."
+msgstr "Sohbet panelini kullanmadan önce Hitsteps API kodunu WordPress Ayarları -> Hitsteps içinde yapılandırın."
+
+#: hitsteps.php:1799
+msgid "Please configure your Hitsteps API code in WordPress settings -> Hitsteps before using the statistics widget."
+msgstr "İstatistik modülünü kullanmadan önce Hitsteps API kodunuzu WordPress Ayarları -> Hitsteps içinde yapılandırın."
+
+#: init.woocommerce.php:256
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable WooCommerce email analytics."
+msgstr "WooCommerce e-posta analizini etkinleştirmek için WordPress ayarları sayfasında Hitsteps API kodunu etkinleştirin."
+
+#: init.cf7.php:178
+#: init.ninjaform.php:68
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable contact form analytics."
+msgstr "İletişim formu analizini etkinleştirmek için WordPress ayarları sayfasında Hitsteps API kodunu etkinleştirin."
+
+#: init.gravityform.php:271
+msgid "Please install the Hitsteps API code for this feature to work. You can find it in the Hitsteps menu under Settings."
+msgstr "Bu özelliğin çalışması için Hitsteps API kodunu kurun. Bunu Hitsteps menüsünde Ayarlar altında bulabilirsiniz."
+
+#: api.payload.php:117
+msgid "Please install the Hitsteps API code from the settings menu."
+msgstr "Ayarlar menüsünden Hitsteps API kodunu kurun."
+
+#: admin-settings-page.php:197
+msgid "Prefer email"
+msgstr "E-postayı tercih et"
+
+#: admin-settings-page.php:197
+msgid "Prefer name"
+msgstr "Adı tercih et"
+
+#: admin-settings-page.php:241
+msgid "Read the complete WordPress setup guide"
+msgstr "Tam WordPress kurulum kılavuzunu oku"
+
+#: hitsteps.php:5
+msgid "Real-time visitor analytics and tracking for WordPress with visitor journeys, heatmaps, live chat, WooCommerce context, and uptime alerts."
+msgstr "Ziyaretçi yolculukları, ısı haritaları, canlı sohbet, WooCommerce bağlamı ve erişilebilirlik uyarılarıyla WordPress için gerçek zamanlı ziyaretçi analizi ve izleme."
+
+#: admin-settings-page.php:251
+msgid "Real-time website statistics"
+msgstr "Gerçek zamanlı web sitesi istatistikleri"
+
+#: init.gravityform.php:747
+msgid "Recent Referral"
+msgstr "Son yönlendirme"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "Recent pageviews are"
+msgstr "Son sayfa görüntülemeleri"
+
+#: init.gravityform.php:199
+msgid "Recent visitor pageviews path and their referrers will be shown in email"
+msgstr "Ziyaretçinin son sayfa görüntüleme yolu ve yönlendirenleri e-postada gösterilecek"
+
+#: hitsteps.php:1250
+msgid "Recent visitors"
+msgstr "Son ziyaretçiler"
+
+#: admin-settings-page.php:181
+#: admin-settings-page.php:182
+msgid "Recent visitors widget"
+msgstr "Son ziyaretçiler modülü"
+
+#: admin-settings-page.php:191
+msgid "Recommended because dashboard widgets contain your private Hitsteps API key."
+msgstr "Pano modülleri gizli Hitsteps API anahtarınızı içerdiği için önerilir."
+
+#: admin-settings-page.php:211
+msgid "Record paid order revenue and include buyer details and recent page paths in New Order emails."
+msgstr "Ödenmiş sipariş gelirini kaydedin ve Yeni Sipariş e-postalarına alıcı ayrıntılarını ve son sayfa yollarını ekleyin."
+
+#: admin-settings-page.php:216
+msgid "Record successful supported form submissions and add visitor details to notifications. Contact Form 7, Ninja Forms, and Gravity Forms can enable Hitsteps in their builders."
+msgstr "Desteklenen başarılı form gönderimlerini kaydedin ve bildirimlere ziyaretçi ayrıntıları ekleyin. Contact Form 7, Ninja Forms ve Gravity Forms kendi form oluşturucularında Hitsteps’i etkinleştirebilir."
+
+#: admin-settings-page.php:227
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+#: admin-settings-page.php:42
+msgid "See who is on your site right now"
+msgstr "Şu anda sitenizde kimin olduğunu görün"
+
+#: hitsteps.php:1860
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: hitsteps.php:1733
+msgid "Show New Visitors Count for Today"
+msgstr "Bugünkü yeni ziyaretçi sayısını göster"
+
+#: hitsteps.php:1744
+msgid "Show New Visitors Count for Yesterday"
+msgstr "Dünkü yeni ziyaretçi sayısını göster"
+
+#: hitsteps.php:1737
+msgid "Show New Visits % Today"
+msgstr "Bugünkü yeni ziyaret yüzdesini göster"
+
+#: hitsteps.php:1748
+msgid "Show New Visits % Yesterday"
+msgstr "Dünkü yeni ziyaret yüzdesini göster"
+
+#: hitsteps.php:1731
+msgid "Show Pageviews Today"
+msgstr "Bugünkü sayfa görüntülemelerini göster"
+
+#: hitsteps.php:1742
+msgid "Show Pageviews Yesterday"
+msgstr "Dünkü sayfa görüntülemelerini göster"
+
+#: hitsteps.php:1735
+msgid "Show Returning Visitors Today"
+msgstr "Bugünkü geri dönen ziyaretçileri göster"
+
+#: hitsteps.php:1746
+msgid "Show Returning Visitors Yesterday"
+msgstr "Dünkü geri dönen ziyaretçileri göster"
+
+#: hitsteps.php:1751
+msgid "Show Total Pageviews"
+msgstr "Toplam sayfa görüntülemelerini göster"
+
+#: hitsteps.php:1753
+msgid "Show Total Visits"
+msgstr "Toplam ziyaretleri göster"
+
+#: init.gravityform.php:221
+msgid "Show Visitor Base"
+msgstr "Ziyaretçi tabanını göster"
+
+#: init.gravityform.php:144
+msgid "Show Visitor IP and Details"
+msgstr "Ziyaretçi IP ve ayrıntılarını göster"
+
+#: init.gravityform.php:259
+msgid "Show Visitor Link"
+msgstr "Ziyaretçi bağlantısını göster"
+
+#: init.gravityform.php:184
+msgid "Show Visitor Path"
+msgstr "Ziyaretçi yolunu göster"
+
+#: hitsteps.php:1729
+msgid "Show Visits Today"
+msgstr "Bugünkü ziyaretleri göster"
+
+#: hitsteps.php:1740
+msgid "Show Vists Yesterday"
+msgstr "Dünkü ziyaretleri göster"
+
+#: hitsteps.php:1727
+msgid "Show online counts"
+msgstr "Çevrimiçi sayıları göster"
+
+#: admin-settings-page.php:181
+msgid "Show recent visitor activity on the WordPress dashboard."
+msgstr "WordPress panosunda son ziyaretçi etkinliğini göster."
+
+#: admin-settings-page.php:176
+msgid "Show the Hitsteps analytics summary on the WordPress dashboard."
+msgstr "WordPress panosunda Hitsteps analiz özetini göster."
+
+#: api.payload.php:156
+#: api.payload.php:328
+msgid "Tablet"
+msgstr "Tablet"
+
+#: hitsteps.php:900
+msgid "The Hitsteps registration service returned an invalid API code."
+msgstr "Hitsteps kayıt hizmeti geçersiz bir API kodu döndürdü."
+
+#: init.gravityform.php:109
+#: init.gravityform.php:431
+#: init.gravityform.php:800
+msgid "This label is only for your reference on this page. Visitors will not see it."
+msgstr "Bu etiket yalnızca bu sayfadaki referansınız içindir. Ziyaretçiler bunu görmez."
+
+#: hitsteps.php:1724
+msgid "This widget lets you show visitor statistics publicly in your sidebar."
+msgstr "Bu modül, ziyaretçi istatistiklerini kenar çubuğunuzda herkese açık şekilde göstermenizi sağlar."
+
+#: admin-settings-page.php:233
+msgid "Three steps to your first live visit"
+msgstr "İlk gerçek zamanlı ziyaretinize üç adım"
+
+#: hitsteps.php:1403
+#: hitsteps.php:1721
+msgid "Title:"
+msgstr "Başlık:"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "To"
+msgstr "Hedef"
+
+#: init.cf7.php:113
+msgid "To use the value input through this field in a mail field, you need to insert the corresponding mail-tag %s into the field on the Mail tab."
+msgstr "Bu alandan girilen değeri bir e-posta alanında kullanmak için ilgili e-posta etiketi %s değerini E-posta sekmesindeki alana eklemeniz gerekir."
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1242
+msgid "Today"
+msgstr "Bugün"
+
+#: admin-settings-page.php:57
+msgid "Tracking is connected and your dashboard widgets are ready."
+msgstr "İzleme bağlı ve pano modülleriniz hazır."
+
+#: admin-settings-page.php:246
+msgid "Tracking non-WordPress pages?"
+msgstr "WordPress dışı sayfaları mı izliyorsunuz?"
+
+#: welcome-demo.php:25
+msgid "Try Godview with example data"
+msgstr "Godview'i örnek verilerle deneyin"
+
+#: hitsteps.php:1756
+msgid "Use Custom Theme?"
+msgstr "Özel tema kullanılsın mı?"
+
+#: admin-settings-page.php:196
+msgid "Use logged-in names or comment emails to recognize visitors when permitted."
+msgstr "İzin verildiğinde ziyaretçileri tanımak için oturum açmış kullanıcı adlarını veya yorum e-postalarını kullanın."
+
+#: admin-settings-page.php:201
+msgid "Use the dashboard cookie method to keep administrator visits out of reports."
+msgstr "Yönetici ziyaretlerini raporlardan uzak tutmak için pano çerezi yöntemini kullanın."
+
+#: admin-settings-page.php:246
+msgid "Use this snippet only on pages that are not already covered by this WordPress plugin."
+msgstr "Bu kod parçacığını yalnızca bu WordPress eklentisinin zaten kapsamadığı sayfalarda kullanın."
+
+#: init.gravityform.php:159
+msgid "Visitor IP, ISP, Name and details will be shown in email"
+msgstr "Ziyaretçi IP’si, ISP’si, adı ve ayrıntıları e-postada gösterilecek"
+
+#: init.gravityform.php:236
+msgid "Visitor first landing time, landing page and landing referrer will be shown"
+msgstr "Ziyaretçinin ilk geliş zamanı, açılış sayfası ve ilk yönlendiren kaynağı gösterilecek"
+
+#: admin-settings-page.php:196
+#: admin-settings-page.php:197
+msgid "Visitor identity"
+msgstr "Ziyaretçi kimliği"
+
+#: admin-settings-page.php:264
+msgid "Visitor map and traffic context"
+msgstr "Ziyaretçi haritası ve trafik bağlamı"
+
+#: admin-settings-page.php:221
+#: admin-settings-page.php:222
+msgid "Visitor map widget"
+msgstr "Ziyaretçi haritası modülü"
+
+#: hitsteps.php:1243
+msgid "Visitors Map"
+msgstr "Ziyaretçi haritası"
+
+#: admin-settings-page.php:164
+msgid "Website API key"
+msgstr "Web sitesi API anahtarı"
+
+#: admin-settings-page.php:159
+msgid "Website connection"
+msgstr "Web sitesi bağlantısı"
+
+#: hitsteps.php:513
+#: hitsteps.php:561
+msgid "Website last 48 hours pageviews graph"
+msgstr "Son 48 saatin sayfa görüntüleme grafiği"
+
+#: hitsteps.php:1443
+msgid "What is this widget?"
+msgstr "Bu modül nedir?"
+
+#: admin-settings-page.php:259
+msgid "What you get"
+msgstr "Ne elde edersiniz"
+
+#: admin-settings-page.php:212
+msgid "WooCommerce context"
+msgstr "WooCommerce bağlamı"
+
+#: admin-settings-page.php:266
+msgid "WooCommerce revenue and form conversions"
+msgstr "WooCommerce geliri ve form dönüşümleri"
+
+#: admin-settings-page.php:211
+msgid "WooCommerce revenue and visitor context"
+msgstr "WooCommerce geliri ve ziyaretçi bağlamı"
+
+#: admin-settings-page.php:291
+msgid "WordPress setup guide"
+msgstr "WordPress kurulum kılavuzu"
+
+#: hitsteps.php:1726
+#: hitsteps.php:1728
+#: hitsteps.php:1730
+#: hitsteps.php:1732
+#: hitsteps.php:1734
+#: hitsteps.php:1736
+#: hitsteps.php:1739
+#: hitsteps.php:1741
+#: hitsteps.php:1743
+#: hitsteps.php:1745
+#: hitsteps.php:1747
+#: hitsteps.php:1750
+#: hitsteps.php:1752
+#: hitsteps.php:1755
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "Yes"
+msgstr "Evet"
+
+#: hitsteps.php:834
+msgid "You need to accept the terms and conditions."
+msgstr "Şartları ve koşulları kabul etmelisiniz."
+
+#: hitsteps.php:1044
+#: hitsteps.php:1111
+#: hitsteps.php:1172
+#: hitsteps.php:1213
+msgid "You need a Hitsteps account to get an API key. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "API anahtarı almak için bir Hitsteps hesabına ihtiyacınız var. 7 günlük ücretsiz denemenizi başlatın. Bitmeden önce istediğiniz zaman iptal edin."
+
+#: admin-settings-page.php:160
+msgid "Your API key is installed. You can replace it here if this WordPress site should report to another Hitsteps website."
+msgstr "API anahtarınız kurulu. Bu WordPress sitesi başka bir Hitsteps web sitesine rapor göndermeliyse burada değiştirebilirsiniz."
+
+#: hitsteps.php:1405
+#: hitsteps.php:1722
+msgid "Your Comment:"
+msgstr "Yorumunuz:"
+
+#: hitsteps.php:1025
+#: hitsteps.php:1095
+#: hitsteps.php:1156
+#: hitsteps.php:1206
+msgid "Your browser cannot show our widget iframe. Please open the Hitsteps dashboard manually."
+msgstr "Tarayıcınız gömülü modül çerçevemizi gösteremiyor. Lütfen Hitsteps panosunu manuel olarak açın."
+
+#: hitsteps.php:1445
+msgid "can notify you about incoming messages and let you chat with visitors."
+msgstr "gelen mesajlar hakkında sizi bilgilendirebilir ve ziyaretçilerle sohbet etmenizi sağlayabilir."
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "from"
+msgstr "kimden"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "landed on"
+msgstr "şuraya geldi"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "minutes"
+msgstr "dakika"
+
+#: api.payload.php:353
+msgid "more than"
+msgstr "daha fazla"
+
+#: api.payload.php:352
+msgid "more than 50"
+msgstr "50’den fazla"
+
+#: hitsteps.php:1445
+msgid "or"
+msgstr "veya"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "pages, result in spending"
+msgstr "sayfa, harcanan süre"
+
+#: admin-settings-page.php:251
+msgid "real-time web visitor analytics and chat support"
+msgstr "Gerçek zamanlı web ziyaretçi analizi ve sohbet desteği"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "visited"
+msgstr "ziyaret edildi"
+
+#: admin-settings-page.php:152
+msgid "Start your 7-day Pro trial on hitsteps.com"
+msgstr "hitsteps.com'da 7 günlük Pro denemenizi başlatın"
+
+#: wordpress-expired-notice.php:116
+msgid "Hitsteps is installed on this site but is not recording visits."
+msgstr "Hitsteps bu sitede kurulu ancak ziyaretleri kaydetmiyor."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate your Hitsteps plan to see your visitors, live activity and reports again."
+msgstr "Ziyaretçilerinizi, canlı etkinliği ve raporları yeniden görmek için Hitsteps planınızı yeniden etkinleştirin."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate Hitsteps"
+msgstr "Hitsteps'i yeniden etkinleştir"
+
+#: wordpress-expired-notice.php:116
+#, php-format
+msgid "No longer using Hitsteps? You can remove it on the %1$sPlugins%2$s screen."
+msgstr "Artık Hitsteps kullanmıyor musunuz? %1$sEklentiler%2$s ekranından kaldırabilirsiniz."
+
+#: admin-settings-page.php:169
+msgid "Connected, but not recording visits"
+msgstr "Bağlı ancak ziyaretleri kaydetmiyor"
+
+
+#: admin-settings-page.php:177
+msgid "API key not recognized"
+msgstr "API anahtarı tanınmadı"
+
+#: admin-settings-page.php:177
+msgid "API key incomplete"
+msgstr "API anahtarı eksik"
+
+#: admin-settings-page.php:61
+msgid "We couldn't find a Hitsteps website for this API key, so no visits are recorded yet. Copy the API key from your website settings in Hitsteps and paste it again."
+msgstr "Bu API anahtarı için Hitsteps’te bir web sitesi bulamadık, bu yüzden henüz ziyaret kaydedilmiyor. API anahtarını Hitsteps’teki web sitesi ayarlarınızdan kopyalayıp yeniden yapıştırın."
+
+#: admin-settings-page.php:61
+msgid "This is only the first part of your API key. Paste the full 37-character key from your website settings in Hitsteps to see your visitor stats in WordPress."
+msgstr "Bu, API anahtarınızın yalnızca ilk kısmı. Ziyaretçi istatistiklerinizi WordPress’te görmek için 37 karakterlik anahtarın tamamını Hitsteps’teki web sitesi ayarlarınızdan yapıştırın."
+
+#: admin-settings-page.php:199
+msgid "Show daily pageviews graph in post, page and product lists"
+msgstr "Yazı, sayfa ve ürün listelerinde günlük sayfa görüntüleme grafiğini göster"
+
+#: admin-settings-page.php:207
+msgid "Show the last 48 hours pageviews graph in the WordPress admin bar"
+msgstr "WordPress yönetim çubuğunda son 48 saatin sayfa görüntüleme grafiğini göster"
+
+#: wordpress-trial-banner.php:122
+msgid "One step left"
+msgstr "Tek adım kaldı"
+
+#: wordpress-trial-banner.php:123
+msgid "Choose your plan and add a card to start your 7-day free trial. You won't be charged during the trial."
+msgstr "7 günlük ücretsiz denemenizi başlatmak için planınızı seçin ve bir kart ekleyin. Deneme süresince sizden ücret alınmaz."
+
+#: wordpress-trial-banner.php:124
+msgid "Account created"
+msgstr "Hesap oluşturuldu"
+
+#: wordpress-trial-banner.php:124
+msgid "Tracking code installed"
+msgstr "İzleme kodu kuruldu"
+
+#: wordpress-trial-banner.php:126
+msgid "Choose plan and start trial"
+msgstr "Plan seç ve denemeyi başlat"

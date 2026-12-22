@@ -1,0 +1,1052 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hitsteps Web Analytics\n"
+"Report-Msgid-Bugs-To: https://www.hitsteps.com/contact.php\n"
+"POT-Creation-Date: 2026-08-30 00:00+0000\n"
+"PO-Revision-Date: 2026-08-30 00:00+0000\n"
+"Last-Translator: Hitsteps <support@hitsteps.com>\n"
+"Language-Team: Hitsteps\n"
+"Language: nb_NO\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hitsteps-visitor-manager\n"
+
+#: hitsteps.php:954
+msgid "<h2>Nonce is not valid.</h2>"
+msgstr "<h2>Sikkerhetstokenet er ugyldig.</h2>"
+
+#: hitsteps.php:949
+msgid "<h2>The API code you entered is not valid. You can find your API code in the Hitsteps dashboard settings.</h2>"
+msgstr "<h2>API-koden du skrev inn, er ikke gyldig. Du finner API-koden i innstillingene i Hitsteps-kontrollpanelet.</h2>"
+
+#: hitsteps.php:935
+msgid "<h2>You have entered javascript tracking code. Please use API code instead.</h2>"
+msgstr "<h2>Du har skrevet inn JavaScript-sporingskode. Bruk API-koden i stedet.</h2>"
+
+#: hitsteps.php:638
+msgid "Add your <a href=\"%1$s\">Hitsteps API key</a> to start tracking visitors and unlock live analytics in WordPress."
+msgstr "Legg til <a href=\"%1$s\">Hitsteps API-nøkkelen</a> for å starte sporing av besøkende og åpne sanntidsanalyse i WordPress."
+
+#: admin-settings-page.php:191
+#: admin-settings-page.php:192
+msgid "Administrator-only widgets"
+msgstr "Moduler bare for administratorer"
+
+#: admin-settings-page.php:173
+msgid "Advanced settings"
+msgstr "Avanserte innstillinger"
+
+#: admin-settings-page.php:160
+msgid "Already have a website in Hitsteps? Paste its API key below instead of using automatic connection."
+msgstr "Har du allerede et nettsted i Hitsteps? Lim inn API-nøkkelen nedenfor i stedet for å bruke automatisk tilkobling."
+
+#: admin-settings-page.php:278
+msgid "App Store"
+msgstr "App Store"
+
+#: hitsteps.php:1408
+#: hitsteps.php:1759
+msgid "Auto-Detect"
+msgstr "Oppdag automatisk"
+
+#: hitsteps.php:835
+#: hitsteps.php:860
+msgid "Cannot find your website address"
+msgstr "Finner ikke nettstedsadressen din"
+
+#: hitsteps.php:836
+#: hitsteps.php:861
+msgid "Cannot find your website name"
+msgstr "Finner ikke nettstedsnavnet ditt"
+
+#: admin-settings-page.php:77
+msgid "Choose how to connect"
+msgstr "Velg hvordan du vil koble til"
+
+#: admin-settings-page.php:221
+msgid "Choose the map shown on the WordPress dashboard."
+msgstr "Velg kartet som vises i WordPress-kontrollpanelet."
+
+#: hitsteps.php:1445
+msgid "Chrome extension"
+msgstr "Chrome-utvidelse"
+
+#: admin-settings-page.php:236
+msgid "Click \"Create account and connect\" (or log in)."
+msgstr "Klikk på \"Opprett konto og koble til\" (eller logg inn)."
+
+#: admin-settings-page.php:238
+msgid "Come back and open the dashboard: your visit shows as a live visitor."
+msgstr "Kom tilbake og åpne dashbordet: besøket ditt vises som en live-besøkende."
+
+#: hitsteps.php:638
+msgid "Connect Hitsteps Analytics."
+msgstr "Koble til Hitsteps-analyse."
+
+#: admin-settings-page.php:73
+msgid "Connect Hitsteps automatically"
+msgstr "Koble til Hitsteps automatisk"
+
+#: admin-settings-page.php:159
+msgid "Connect with an API key"
+msgstr "Koble til med en API-nøkkel"
+
+#: admin-settings-page.php:43
+msgid "Connect your site in one step. Create your account below and Hitsteps installs the tracking for you. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "Koble til nettstedet ditt i ett steg. Opprett kontoen din nedenfor, så installerer Hitsteps sporingen for deg. Start en gratis prøveperiode på 7 dager. Avslutt når som helst før den er over."
+
+#: admin-settings-page.php:57
+msgid "Connect your site to start tracking."
+msgstr "Koble til nettstedet ditt for å starte sporingen."
+
+#: admin-settings-page.php:163
+msgid "Connected and tracking"
+msgstr "Tilkoblet og sporer"
+
+#: admin-settings-page.php:295
+msgid "Contact support"
+msgstr "Kontakt brukerstøtte"
+
+#: admin-settings-page.php:293
+msgid "Contact-form analytics"
+msgstr "Kontaktformularanalyse"
+
+#: admin-settings-page.php:217
+msgid "Contact-form context"
+msgstr "Kontaktformularkontekst"
+
+#: init.gravityform.php:293
+msgid "Contain a link to click and view visitor profile in web dashboard"
+msgstr "Inneholder en lenke for å åpne besøksprofilen i webkontrollpanelet"
+
+#: admin-settings-page.php:206
+msgid "Count clicks so Hitsteps can build heatmaps and page interaction reports."
+msgstr "Tell klikk slik at Hitsteps kan lage varmekart og rapporter for sideinteraksjon."
+
+#: admin-settings-page.php:74
+msgid "Create an account, or log in to the one you have. We install the API key for you: no code and no theme edits."
+msgstr "Opprett en konto, eller logg inn på den du har. Vi installerer API-nøkkelen for deg: ingen kode og ingen endringer i temaet."
+
+#: admin-settings-page.php:78
+msgid "Create account"
+msgstr "Opprett konto"
+
+#: admin-settings-page.php:119
+msgid "Create account and connect"
+msgstr "Opprett konto og koble til"
+
+#: hitsteps.php:1441
+msgid "Custom Offline Icon: (optional)"
+msgstr "Egendefinert frakoblet ikon: (valgfritt)"
+
+#: hitsteps.php:1439
+msgid "Custom Online Icon: (optional)"
+msgstr "Egendefinert tilkoblet ikon: (valgfritt)"
+
+#: hitsteps.php:1904
+msgid "Daily Pageviews"
+msgstr "Daglige sidevisninger"
+
+#: admin-settings-page.php:176
+#: admin-settings-page.php:177
+msgid "Dashboard summary"
+msgstr "Kontrollpanelsammendrag"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Device"
+msgstr "Enhet"
+
+#: api.payload.php:196
+#: api.payload.php:368
+msgid "Direct"
+msgstr "Direkte"
+
+#: init.cf7.php:110
+#: init.ninjaform.php:124
+msgid "Disable Visitor Base Visits"
+msgstr "Deaktiver besøksbase"
+
+#: init.cf7.php:107
+#: init.ninjaform.php:120
+msgid "Disable Visitor IP, Name, ISP and Country information"
+msgstr "Deaktiver besøks-IP, navn, ISP og landinformasjon"
+
+#: init.cf7.php:109
+#: init.ninjaform.php:123
+msgid "Disable Visitor More Information Link"
+msgstr "Deaktiver lenke til mer besøksinformasjon"
+
+#: init.cf7.php:108
+#: init.ninjaform.php:122
+msgid "Disable Visitor Viewed Pages Path"
+msgstr "Deaktiver besøkerens viste sidebane"
+
+#: hitsteps.php:616
+msgid "Dismiss"
+msgstr "Avvis"
+
+#: admin-settings-page.php:276
+msgid "Download Hitsteps on the App Store"
+msgstr "Last ned Hitsteps i App Store"
+
+#: admin-settings-page.php:278
+msgid "Download on the"
+msgstr "Last ned på"
+
+#: admin-settings-page.php:95
+#: admin-settings-page.php:133
+msgid "Email"
+msgstr "E-post"
+
+#: hitsteps.php:837
+msgid "Email address is required"
+msgstr "E-postadresse er påkrevd"
+
+#: admin-settings-page.php:187
+msgid "Enabled"
+msgstr "Aktivert"
+
+#: admin-settings-page.php:298
+#: hitsteps.php:616
+msgid "Enjoying Hitsteps?"
+msgstr "Liker du Hitsteps?"
+
+#: admin-settings-page.php:166
+msgid "Enter your website's Hitsteps API key"
+msgstr "Skriv inn nettstedets Hitsteps API-nøkkel"
+
+#: admin-settings-page.php:79
+msgid "Existing account"
+msgstr "Eksisterende konto"
+
+#: welcome-demo.php:24
+msgid "Explore a made-up shop with example visitors. No signup needed. This demo does not show traffic from your website."
+msgstr "Utforsk en oppdiktet butikk med eksempelbesøkende. Ingen registrering nødvendig. Denne demoen viser ikke trafikk fra nettstedet ditt."
+
+#: admin-settings-page.php:167
+msgid "Find API key"
+msgstr "Finn API-nøkkel"
+
+#: admin-settings-page.php:169
+msgid "Find the key under Tracking Code in your Hitsteps website settings. Each website has its own key."
+msgstr "Finn nøkkelen under Sporingskode i innstillingene for Hitsteps-nettstedet. Hvert nettsted har sin egen nøkkel."
+
+#: hitsteps.php:1445
+msgid "Firefox add-on"
+msgstr "Firefox-tillegg"
+
+#: api.payload.php:260
+msgid "First Visited From"
+msgstr "Først besøkt fra"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "First visited"
+msgstr "Først besøkt"
+
+#: admin-settings-page.php:143
+msgid "Forgot password?"
+msgstr "Glemt passord?"
+
+#: admin-settings-page.php:216
+msgid "Form conversions and visitor context"
+msgstr "Skjemakonverteringer og besøkskontekst"
+
+#: api.payload.php:158
+#: api.payload.php:199
+#: api.payload.php:330
+#: api.payload.php:371
+msgid "From"
+msgstr "Fra"
+
+#: admin-settings-page.php:280
+msgid "Get Hitsteps on Google Play"
+msgstr "Hent Hitsteps på Google Play"
+
+#: admin-settings-page.php:282
+msgid "Get it on"
+msgstr "Hent den på"
+
+#: admin-settings-page.php:282
+msgid "Google Play"
+msgstr "Google Play"
+
+#: init.gravityform.php:48
+msgid "HS Analytics"
+msgstr "HS Analytics"
+
+#: init.gravityform.php:378
+msgid "HS Base Ref"
+msgstr "HS-basis-henvisning"
+
+#: admin-settings-page.php:206
+#: admin-settings-page.php:207
+#: admin-settings-page.php:265
+msgid "Heatmaps and Page Analysis"
+msgstr "Varmekart og sideanalyse"
+
+#: admin-settings-page.php:288
+msgid "Help and resources"
+msgstr "Hjelp og ressurser"
+
+#: hitsteps.php:6
+#: hitsteps.php:459
+msgid "Hitsteps"
+msgstr "Hitsteps"
+
+#: hitsteps.php:1233
+msgid "Hitsteps - Your Analytics Summary"
+msgstr "Hitsteps - din analysesammendrag"
+
+#: hitsteps.php:1043
+#: hitsteps.php:1110
+#: hitsteps.php:1171
+#: hitsteps.php:1212
+msgid "Hitsteps API code is not installed. Please open WordPress settings -> Hitsteps for instructions."
+msgstr "Hitsteps API-kode er ikke installert. Åpne WordPress-innstillinger -> Hitsteps for instruksjoner."
+
+#: init.cf7.php:86
+#: api.payload.php:149
+#: api.payload.php:321
+#: hitsteps.php:545
+#: init.ninjaform.php:212
+#: init.gravityform.php:63
+#: init.gravityform.php:697
+msgid "Hitsteps Analytics"
+msgstr "Hitsteps-analyse"
+
+#: init.gravityform.php:392
+#: init.gravityform.php:700
+msgid "Hitsteps Base Referral"
+msgstr "Hitsteps basis-henvisning"
+
+#: commerce-woocommerce.php:1054
+msgid "Hitsteps Commerce has %d order event that needs attention."
+msgid_plural "Hitsteps Commerce has %d order events that need attention."
+msgstr[0] "Hitsteps Commerce har %d ordrehendelse som trenger oppmerksomhet."
+msgstr[1] "Hitsteps Commerce har %d ordrehendelser som trenger oppmerksomhet."
+
+#: hitsteps.php:1285
+msgid "Hitsteps Live Chat Support"
+msgstr "Hitsteps-støtte for nettprat"
+
+#: init.gravityform.php:703
+msgid "Hitsteps Most Recent External Referral"
+msgstr "Nyeste eksterne Hitsteps-henvisning"
+
+#: hitsteps.php:459
+msgid "Hitsteps Options"
+msgstr "Hitsteps-alternativer"
+
+#: init.gravityform.php:761
+msgid "Hitsteps Recent Referral"
+msgstr "Nylig Hitsteps-henvisning"
+
+#: hitsteps.php:1519
+msgid "Hitsteps Statistics"
+msgstr "Hitsteps-statistikk"
+
+#: init.ninjaform.php:87
+msgid "Hitsteps Tracker"
+msgstr "Hitsteps-sporing"
+
+#: hitsteps.php:3
+msgid "Hitsteps Web Analytics"
+msgstr "Hitsteps Web Analytics"
+
+#: admin-settings-page.php:273
+msgid "Hitsteps analytics dashboard preview"
+msgstr "Forhåndsvisning av Hitsteps analysepanel"
+
+#: api.payload.php:146
+#: api.payload.php:250
+#: api.payload.php:318
+msgid "Hitsteps error #%1$s: %2$s"
+msgstr "Hitsteps-feil #%1$s: %2$s"
+
+#: admin-settings-page.php:41
+msgid "Hitsteps for WordPress"
+msgstr "Hitsteps for WordPress"
+
+#: admin-settings-page.php:275
+msgid "Hitsteps mobile apps"
+msgstr "Hitsteps mobilapper"
+
+#: hitsteps.php:1443
+msgid "Hitsteps offers a built-in live chat feature. The widget shows an online support icon when you are online and an offline message form icon when you are not online."
+msgstr "Hitsteps har en innebygd nettpratfunksjon. Modulen viser et ikon for nettbasert støtte når du er tilkoblet, og et frakoblet meldingsskjema når du ikke er tilkoblet."
+
+#: admin-settings-page.php:36
+msgid "Hitsteps settings"
+msgstr "Hitsteps-innstillinger"
+
+#: admin-settings-page.php:57
+msgid "Hitsteps settings saved."
+msgstr "Hitsteps-innstillinger lagret."
+
+#: hitsteps.php:44
+msgid "Hitsteps tracking code not shown because you're an administrator and you've configured the Hitsteps plugin to ignore administrator visits."
+msgstr "Hitsteps-sporingskoden vises ikke fordi du er administrator og har satt Hitsteps-utvidelsen til å ignorere administratorbesøk."
+
+#: api.payload.php:102
+msgid "Hitsteps webserver is down at moment. connection couldn't established."
+msgstr "Hitsteps-webserveren er nede for øyeblikket. Tilkoblingen kunne ikke opprettes."
+
+#: api.payload.php:321
+msgid "Hitsteps: You can hide this column"
+msgstr "Hitsteps: Du kan skjule denne kolonnen"
+
+#: admin-settings-page.php:107
+msgid "How did you hear about Hitsteps?"
+msgstr "Hvordan hørte du om Hitsteps?"
+
+#: admin-settings-page.php:114
+msgid "I agree to the <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps terms</a> and <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">privacy policy</a>. I also agree to let Hitsteps send me emails about my website and service, and I want to create a Hitsteps account and get this website's API key automatically from Hitsteps servers."
+msgstr "Jeg godtar <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps-vilkårene</a> og <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">personvernerklæringen</a>. Jeg godtar også at Hitsteps sender meg e-poster om nettstedet mitt og tjenesten, og jeg vil opprette en Hitsteps-konto og hente API-nøkkelen for dette nettstedet automatisk fra Hitsteps-servere."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "IP"
+msgstr "IP"
+
+#: admin-settings-page.php:197
+msgid "Identity focus"
+msgstr "Identitetsfokus"
+
+#: hitsteps.php:616
+msgid "If it is useful to you, an honest review on WordPress.org helps other site owners find it. Good or bad, we read every one."
+msgstr "Hvis det er nyttig for deg, hjelper en ærlig anmeldelse på WordPress.org andre nettstedeiere med å finne det. God eller dårlig, vi leser alle."
+
+#: admin-settings-page.php:201
+#: admin-settings-page.php:202
+msgid "Ignore administrator activity"
+msgstr "Ignorer administratoraktivitet"
+
+#: init.cf7.php:127
+msgid "Insert Tag"
+msgstr "Sett inn etikett"
+
+#: admin-settings-page.php:248
+msgid "JavaScript tracking code"
+msgstr "JavaScript-sporingskode"
+
+#: api.payload.php:213
+#: api.payload.php:385
+msgid "Know more about this visitor"
+msgstr "Finn ut mer om denne besøkende"
+
+#: hitsteps.php:1407
+#: hitsteps.php:1758
+msgid "Language:"
+msgstr "Språk:"
+
+#: admin-settings-page.php:298
+msgid "Leave a WordPress.org review"
+msgstr "Legg igjen en anmeldelse på WordPress.org"
+
+#: hitsteps.php:616
+msgid "Leave a review"
+msgstr "Skriv en anmeldelse"
+
+#: admin-settings-page.php:262
+msgid "Live visitor journeys and recent activity"
+msgstr "Besøksreiser i sanntid og nylig aktivitet"
+
+#: admin-settings-page.php:186
+msgid "Live visitor paths are available alongside summary, recent visitors, and map."
+msgstr "Besøksstier i sanntid er tilgjengelige sammen med sammendrag, nylige besøkende og kart."
+
+#: admin-settings-page.php:144
+msgid "Log in and connect"
+msgstr "Logg inn og koble til"
+
+#: api.payload.php:269
+msgid "Most Recent Referral"
+msgstr "Nyeste henvisning"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Name"
+msgstr "Navn"
+
+#: admin-settings-page.php:103
+msgid "Nickname"
+msgstr "Kallenavn"
+
+#: hitsteps.php:839
+msgid "Nickname is required"
+msgstr "Kallenavn er påkrevd"
+
+#: hitsteps.php:1727
+#: hitsteps.php:1729
+#: hitsteps.php:1731
+#: hitsteps.php:1733
+#: hitsteps.php:1735
+#: hitsteps.php:1737
+#: hitsteps.php:1740
+#: hitsteps.php:1742
+#: hitsteps.php:1744
+#: hitsteps.php:1746
+#: hitsteps.php:1748
+#: hitsteps.php:1751
+#: hitsteps.php:1753
+#: hitsteps.php:1756
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "No"
+msgstr "Nei"
+
+#: admin-settings-page.php:118
+msgid "No tracking starts until the API key is installed."
+msgstr "Sporingen starter ikke før API-nøkkelen er installert."
+
+#: hitsteps.php:840
+#: hitsteps.php:862
+msgid "Nonce is invalid"
+msgstr "Sikkerhetstokenet er ugyldig"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+#: admin-settings-page.php:222
+msgid "Off"
+msgstr "Av"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+msgid "On"
+msgstr "På"
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1241
+msgid "Online"
+msgstr "Online"
+
+#: admin-settings-page.php:263
+msgid "Online Visual visitor paths"
+msgstr "Online Visual besøksstier"
+
+#: admin-settings-page.php:186
+#: hitsteps.php:1203
+msgid "Online Visual widget"
+msgstr "Online Visual-modul"
+
+#: admin-settings-page.php:49
+#: admin-settings-page.php:292
+msgid "Open dashboard"
+msgstr "Åpne kontrollpanel"
+
+#: admin-settings-page.php:169
+msgid "Open setup guide"
+msgstr "Åpne oppsettsveiledning"
+
+#: admin-settings-page.php:237
+msgid "Open your own site once in a private window."
+msgstr "Åpne ditt eget nettsted én gang i et privat vindu."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Org/ISP"
+msgstr "Org/ISP"
+
+#: admin-settings-page.php:294
+msgid "Other integrations"
+msgstr "Andre integrasjoner"
+
+#: api.payload.php:154
+#: api.payload.php:326
+msgid "PC"
+msgstr "PC"
+
+#: admin-settings-page.php:99
+#: admin-settings-page.php:137
+msgid "Password"
+msgstr "Passord"
+
+#: hitsteps.php:838
+msgid "Password is required"
+msgstr "Passord er påkrevd"
+
+#: api.payload.php:155
+#: api.payload.php:327
+msgid "Phone"
+msgstr "Telefon"
+
+#: hitsteps.php:1453
+msgid "Please configure the Hitsteps API code in WordPress settings -> Hitsteps before using the chat widget."
+msgstr "Konfigurer Hitsteps API-kode i WordPress-innstillinger -> Hitsteps før du bruker nettpratmodulen."
+
+#: hitsteps.php:1799
+msgid "Please configure your Hitsteps API code in WordPress settings -> Hitsteps before using the statistics widget."
+msgstr "Konfigurer Hitsteps API-koden din i WordPress-innstillinger -> Hitsteps før du bruker statistikkmodulen."
+
+#: init.woocommerce.php:256
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable WooCommerce email analytics."
+msgstr "Aktiver Hitsteps API-kode på WordPress-innstillingssiden for å aktivere WooCommerce e-postanalyse."
+
+#: init.cf7.php:178
+#: init.ninjaform.php:68
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable contact form analytics."
+msgstr "Aktiver Hitsteps API-kode på WordPress-innstillingssiden for å aktivere kontaktformularanalyse."
+
+#: init.gravityform.php:271
+msgid "Please install the Hitsteps API code for this feature to work. You can find it in the Hitsteps menu under Settings."
+msgstr "Installer Hitsteps API-kode for at denne funksjonen skal virke. Du finner den i Hitsteps-menyen under Innstillinger."
+
+#: api.payload.php:117
+msgid "Please install the Hitsteps API code from the settings menu."
+msgstr "Installer Hitsteps API-kode fra innstillingsmenyen."
+
+#: admin-settings-page.php:197
+msgid "Prefer email"
+msgstr "Foretrekk e-post"
+
+#: admin-settings-page.php:197
+msgid "Prefer name"
+msgstr "Foretrekk navn"
+
+#: admin-settings-page.php:241
+msgid "Read the complete WordPress setup guide"
+msgstr "Les hele oppsettsveiledningen for WordPress"
+
+#: hitsteps.php:5
+msgid "Real-time visitor analytics and tracking for WordPress with visitor journeys, heatmaps, live chat, WooCommerce context, and uptime alerts."
+msgstr "Sanntids besøksanalyse og sporing for WordPress med besøksreiser, varmekart, nettprat, WooCommerce-kontekst og oppetidsvarsler."
+
+#: admin-settings-page.php:251
+msgid "Real-time website statistics"
+msgstr "Nettstedstatistikk i sanntid"
+
+#: init.gravityform.php:747
+msgid "Recent Referral"
+msgstr "Nyeste henvisning"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "Recent pageviews are"
+msgstr "Nylige sidevisninger er"
+
+#: init.gravityform.php:199
+msgid "Recent visitor pageviews path and their referrers will be shown in email"
+msgstr "Besøkerens nylige sidevisningssti og henvisere vises i e-posten"
+
+#: hitsteps.php:1250
+msgid "Recent visitors"
+msgstr "Nylige besøkende"
+
+#: admin-settings-page.php:181
+#: admin-settings-page.php:182
+msgid "Recent visitors widget"
+msgstr "Modul for nylige besøkende"
+
+#: admin-settings-page.php:191
+msgid "Recommended because dashboard widgets contain your private Hitsteps API key."
+msgstr "Anbefales fordi kontrollpanelmoduler inneholder din private Hitsteps API-nøkkel."
+
+#: admin-settings-page.php:211
+msgid "Record paid order revenue and include buyer details and recent page paths in New Order emails."
+msgstr "Registrer betalt ordreomsetning og ta med kjøperdetaljer og nylige sidestier i e-poster om nye ordre."
+
+#: admin-settings-page.php:216
+msgid "Record successful supported form submissions and add visitor details to notifications. Contact Form 7, Ninja Forms, and Gravity Forms can enable Hitsteps in their builders."
+msgstr "Registrer vellykkede støttede skjemainnsendinger og legg besøksdetaljer til varsler. Contact Form 7, Ninja Forms og Gravity Forms kan aktivere Hitsteps i skjemabyggerne sine."
+
+#: admin-settings-page.php:227
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: admin-settings-page.php:42
+msgid "See who is on your site right now"
+msgstr "Se hvem som er på nettstedet ditt akkurat nå"
+
+#: hitsteps.php:1860
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: hitsteps.php:1733
+msgid "Show New Visitors Count for Today"
+msgstr "Vis antall nye besøkende i dag"
+
+#: hitsteps.php:1744
+msgid "Show New Visitors Count for Yesterday"
+msgstr "Vis antall nye besøkende i går"
+
+#: hitsteps.php:1737
+msgid "Show New Visits % Today"
+msgstr "Vis prosent nye besøk i dag"
+
+#: hitsteps.php:1748
+msgid "Show New Visits % Yesterday"
+msgstr "Vis prosent nye besøk i går"
+
+#: hitsteps.php:1731
+msgid "Show Pageviews Today"
+msgstr "Vis sidevisninger i dag"
+
+#: hitsteps.php:1742
+msgid "Show Pageviews Yesterday"
+msgstr "Vis sidevisninger i går"
+
+#: hitsteps.php:1735
+msgid "Show Returning Visitors Today"
+msgstr "Vis tilbakevendende besøkende i dag"
+
+#: hitsteps.php:1746
+msgid "Show Returning Visitors Yesterday"
+msgstr "Vis tilbakevendende besøkende i går"
+
+#: hitsteps.php:1751
+msgid "Show Total Pageviews"
+msgstr "Vis totale sidevisninger"
+
+#: hitsteps.php:1753
+msgid "Show Total Visits"
+msgstr "Vis totale besøk"
+
+#: init.gravityform.php:221
+msgid "Show Visitor Base"
+msgstr "Vis besøksbase"
+
+#: init.gravityform.php:144
+msgid "Show Visitor IP and Details"
+msgstr "Vis besøks-IP og detaljer"
+
+#: init.gravityform.php:259
+msgid "Show Visitor Link"
+msgstr "Vis besøkslenke"
+
+#: init.gravityform.php:184
+msgid "Show Visitor Path"
+msgstr "Vis besøkssti"
+
+#: hitsteps.php:1729
+msgid "Show Visits Today"
+msgstr "Vis besøk i dag"
+
+#: hitsteps.php:1740
+msgid "Show Vists Yesterday"
+msgstr "Vis besøk i går"
+
+#: hitsteps.php:1727
+msgid "Show online counts"
+msgstr "Vis online-antall"
+
+#: admin-settings-page.php:181
+msgid "Show recent visitor activity on the WordPress dashboard."
+msgstr "Vis nylig besøksaktivitet i WordPress-kontrollpanelet."
+
+#: admin-settings-page.php:176
+msgid "Show the Hitsteps analytics summary on the WordPress dashboard."
+msgstr "Vis Hitsteps analysesammendrag i WordPress-kontrollpanelet."
+
+#: api.payload.php:156
+#: api.payload.php:328
+msgid "Tablet"
+msgstr "Nettbrett"
+
+#: hitsteps.php:900
+msgid "The Hitsteps registration service returned an invalid API code."
+msgstr "Hitsteps-registreringstjenesten returnerte en ugyldig API-kode."
+
+#: init.gravityform.php:109
+#: init.gravityform.php:431
+#: init.gravityform.php:800
+msgid "This label is only for your reference on this page. Visitors will not see it."
+msgstr "Denne etiketten er bare til referanse på denne siden. Besøkende vil ikke se den."
+
+#: hitsteps.php:1724
+msgid "This widget lets you show visitor statistics publicly in your sidebar."
+msgstr "Denne modulen lar deg vise besøksstatistikk offentlig i sidefeltet."
+
+#: admin-settings-page.php:233
+msgid "Three steps to your first live visit"
+msgstr "Tre trinn til ditt første sanntidsbesøk"
+
+#: hitsteps.php:1403
+#: hitsteps.php:1721
+msgid "Title:"
+msgstr "Tittel:"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "To"
+msgstr "Til"
+
+#: init.cf7.php:113
+msgid "To use the value input through this field in a mail field, you need to insert the corresponding mail-tag %s into the field on the Mail tab."
+msgstr "For å bruke verdien fra dette feltet i et e-postfelt må du sette inn den tilhørende e-postetiketten %s i feltet på E-post-fanen."
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1242
+msgid "Today"
+msgstr "I dag"
+
+#: admin-settings-page.php:57
+msgid "Tracking is connected and your dashboard widgets are ready."
+msgstr "Sporing er koblet til, og kontrollpanelmodulene er klare."
+
+#: admin-settings-page.php:246
+msgid "Tracking non-WordPress pages?"
+msgstr "Sporer du sider utenfor WordPress?"
+
+#: welcome-demo.php:25
+msgid "Try Godview with example data"
+msgstr "Prøv Godview med eksempeldata"
+
+#: hitsteps.php:1756
+msgid "Use Custom Theme?"
+msgstr "Bruke egendefinert tema?"
+
+#: admin-settings-page.php:196
+msgid "Use logged-in names or comment emails to recognize visitors when permitted."
+msgstr "Bruk innloggede navn eller kommentar-e-poster for å gjenkjenne besøkende når det er tillatt."
+
+#: admin-settings-page.php:201
+msgid "Use the dashboard cookie method to keep administrator visits out of reports."
+msgstr "Bruk kontrollpanelets informasjonskapselmetode for å holde administratorbesøk ute av rapportene."
+
+#: admin-settings-page.php:246
+msgid "Use this snippet only on pages that are not already covered by this WordPress plugin."
+msgstr "Bruk denne kodesnutten bare på sider som ikke allerede dekkes av denne WordPress-utvidelsen."
+
+#: init.gravityform.php:159
+msgid "Visitor IP, ISP, Name and details will be shown in email"
+msgstr "Besøks-IP, ISP, navn og detaljer vises i e-posten"
+
+#: init.gravityform.php:236
+msgid "Visitor first landing time, landing page and landing referrer will be shown"
+msgstr "Besøkerens første landingstid, landingsside og landingshenviser vises"
+
+#: admin-settings-page.php:196
+#: admin-settings-page.php:197
+msgid "Visitor identity"
+msgstr "Besøksidentitet"
+
+#: admin-settings-page.php:264
+msgid "Visitor map and traffic context"
+msgstr "Besøkskart og trafikkontekst"
+
+#: admin-settings-page.php:221
+#: admin-settings-page.php:222
+msgid "Visitor map widget"
+msgstr "Besøkskartmodul"
+
+#: hitsteps.php:1243
+msgid "Visitors Map"
+msgstr "Besøkskart"
+
+#: admin-settings-page.php:164
+msgid "Website API key"
+msgstr "Nettstedets API-nøkkel"
+
+#: admin-settings-page.php:159
+msgid "Website connection"
+msgstr "Nettstedstilkobling"
+
+#: hitsteps.php:513
+#: hitsteps.php:561
+msgid "Website last 48 hours pageviews graph"
+msgstr "Graf over sidevisninger siste 48 timer"
+
+#: hitsteps.php:1443
+msgid "What is this widget?"
+msgstr "Hva er denne modulen?"
+
+#: admin-settings-page.php:259
+msgid "What you get"
+msgstr "Hva du får"
+
+#: admin-settings-page.php:212
+msgid "WooCommerce context"
+msgstr "WooCommerce-kontekst"
+
+#: admin-settings-page.php:266
+msgid "WooCommerce revenue and form conversions"
+msgstr "WooCommerce-omsetning og skjemakonverteringer"
+
+#: admin-settings-page.php:211
+msgid "WooCommerce revenue and visitor context"
+msgstr "WooCommerce-omsetning og besøkskontekst"
+
+#: admin-settings-page.php:291
+msgid "WordPress setup guide"
+msgstr "WordPress-oppsettsveiledning"
+
+#: hitsteps.php:1726
+#: hitsteps.php:1728
+#: hitsteps.php:1730
+#: hitsteps.php:1732
+#: hitsteps.php:1734
+#: hitsteps.php:1736
+#: hitsteps.php:1739
+#: hitsteps.php:1741
+#: hitsteps.php:1743
+#: hitsteps.php:1745
+#: hitsteps.php:1747
+#: hitsteps.php:1750
+#: hitsteps.php:1752
+#: hitsteps.php:1755
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "Yes"
+msgstr "Ja"
+
+#: hitsteps.php:834
+msgid "You need to accept the terms and conditions."
+msgstr "Du må godta vilkårene og betingelsene."
+
+#: hitsteps.php:1044
+#: hitsteps.php:1111
+#: hitsteps.php:1172
+#: hitsteps.php:1213
+msgid "You need a Hitsteps account to get an API key. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "Du trenger en Hitsteps-konto for å få en API-nøkkel. Start en gratis prøveperiode på 7 dager. Avslutt når som helst før den er over."
+
+#: admin-settings-page.php:160
+msgid "Your API key is installed. You can replace it here if this WordPress site should report to another Hitsteps website."
+msgstr "API-nøkkelen din er installert. Du kan erstatte den her hvis dette WordPress-nettstedet skal rapportere til et annet Hitsteps-nettsted."
+
+#: hitsteps.php:1405
+#: hitsteps.php:1722
+msgid "Your Comment:"
+msgstr "Din kommentar:"
+
+#: hitsteps.php:1025
+#: hitsteps.php:1095
+#: hitsteps.php:1156
+#: hitsteps.php:1206
+msgid "Your browser cannot show our widget iframe. Please open the Hitsteps dashboard manually."
+msgstr "Nettleseren din kan ikke vise den innebygde modulrammen. Åpne Hitsteps-kontrollpanelet manuelt."
+
+#: hitsteps.php:1445
+msgid "can notify you about incoming messages and let you chat with visitors."
+msgstr "kan varsle deg om innkommende meldinger og la deg ha nettprat med besøkende."
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "from"
+msgstr "fra"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "landed on"
+msgstr "landet på"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "minutes"
+msgstr "minutter"
+
+#: api.payload.php:353
+msgid "more than"
+msgstr "mer enn"
+
+#: api.payload.php:352
+msgid "more than 50"
+msgstr "mer enn 50"
+
+#: hitsteps.php:1445
+msgid "or"
+msgstr "eller"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "pages, result in spending"
+msgstr "sider, som resulterte i tidsbruk på"
+
+#: admin-settings-page.php:251
+msgid "real-time web visitor analytics and chat support"
+msgstr "Besøksanalyse og chatstøtte i sanntid"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "visited"
+msgstr "besøkt"
+
+#: admin-settings-page.php:152
+msgid "Start your 7-day Pro trial on hitsteps.com"
+msgstr "Start din 7-dagers Pro-prøveperiode på hitsteps.com"
+
+#: wordpress-expired-notice.php:116
+msgid "Hitsteps is installed on this site but is not recording visits."
+msgstr "Hitsteps er installert på dette nettstedet, men registrerer ikke besøk."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate your Hitsteps plan to see your visitors, live activity and reports again."
+msgstr "Aktiver Hitsteps-abonnementet ditt igjen for å se besøkende, live aktivitet og rapporter igjen."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate Hitsteps"
+msgstr "Aktiver Hitsteps igjen"
+
+#: wordpress-expired-notice.php:116
+#, php-format
+msgid "No longer using Hitsteps? You can remove it on the %1$sPlugins%2$s screen."
+msgstr "Bruker du ikke Hitsteps lenger? Du kan fjerne den på skjermen %1$sUtvidelser%2$s."
+
+#: admin-settings-page.php:169
+msgid "Connected, but not recording visits"
+msgstr "Tilkoblet, men registrerer ikke besøk"
+
+
+#: admin-settings-page.php:177
+msgid "API key not recognized"
+msgstr "API-nøkkelen ble ikke gjenkjent"
+
+#: admin-settings-page.php:177
+msgid "API key incomplete"
+msgstr "API-nøkkelen er ufullstendig"
+
+#: admin-settings-page.php:61
+msgid "We couldn't find a Hitsteps website for this API key, so no visits are recorded yet. Copy the API key from your website settings in Hitsteps and paste it again."
+msgstr "Vi fant ikke noe nettsted i Hitsteps for denne API-nøkkelen, så ingen besøk registreres ennå. Kopier API-nøkkelen fra nettstedets innstillinger i Hitsteps, og lim den inn på nytt."
+
+#: admin-settings-page.php:61
+msgid "This is only the first part of your API key. Paste the full 37-character key from your website settings in Hitsteps to see your visitor stats in WordPress."
+msgstr "Dette er bare første del av API-nøkkelen din. Lim inn hele nøkkelen på 37 tegn fra nettstedets innstillinger i Hitsteps for å se besøksstatistikken i WordPress."
+
+#: admin-settings-page.php:199
+msgid "Show daily pageviews graph in post, page and product lists"
+msgstr "Vis grafen over daglige sidevisninger i listene over innlegg, sider og produkter"
+
+#: admin-settings-page.php:207
+msgid "Show the last 48 hours pageviews graph in the WordPress admin bar"
+msgstr "Vis grafen over sidevisninger de siste 48 timene i verktøylinjen i WordPress"
+
+#: wordpress-trial-banner.php:122
+msgid "One step left"
+msgstr "Ett steg igjen"
+
+#: wordpress-trial-banner.php:123
+msgid "Choose your plan and add a card to start your 7-day free trial. You won't be charged during the trial."
+msgstr "Velg abonnement og legg til et kort for å starte den gratis prøveperioden på 7 dager. Du blir ikke belastet i prøveperioden."
+
+#: wordpress-trial-banner.php:124
+msgid "Account created"
+msgstr "Konto opprettet"
+
+#: wordpress-trial-banner.php:124
+msgid "Tracking code installed"
+msgstr "Sporingskode installert"
+
+#: wordpress-trial-banner.php:126
+msgid "Choose plan and start trial"
+msgstr "Velg abonnement og start prøveperioden"

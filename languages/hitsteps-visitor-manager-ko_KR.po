@@ -1,0 +1,1051 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hitsteps Web Analytics\n"
+"Report-Msgid-Bugs-To: https://www.hitsteps.com/contact.php\n"
+"POT-Creation-Date: 2026-08-30 00:00+0000\n"
+"PO-Revision-Date: 2026-08-30 00:00+0000\n"
+"Last-Translator: Hitsteps <support@hitsteps.com>\n"
+"Language-Team: Hitsteps\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hitsteps-visitor-manager\n"
+
+#: hitsteps.php:954
+msgid "<h2>Nonce is not valid.</h2>"
+msgstr "<h2>보안 토큰이 유효하지 않습니다.</h2>"
+
+#: hitsteps.php:949
+msgid "<h2>The API code you entered is not valid. You can find your API code in the Hitsteps dashboard settings.</h2>"
+msgstr "<h2>입력한 API 코드가 유효하지 않습니다. Hitsteps 대시보드 설정에서 API 코드를 찾을 수 있습니다.</h2>"
+
+#: hitsteps.php:935
+msgid "<h2>You have entered javascript tracking code. Please use API code instead.</h2>"
+msgstr "<h2>JavaScript 추적 코드를 입력했습니다. 대신 API 코드를 사용하세요.</h2>"
+
+#: hitsteps.php:638
+msgid "Add your <a href=\"%1$s\">Hitsteps API key</a> to start tracking visitors and unlock live analytics in WordPress."
+msgstr "방문자 추적을 시작하고 WordPress 안에서 실시간 분석을 사용하려면 <a href=\"%1$s\">Hitsteps API 키</a>를 추가하세요."
+
+#: admin-settings-page.php:191
+#: admin-settings-page.php:192
+msgid "Administrator-only widgets"
+msgstr "관리자 전용 위젯"
+
+#: admin-settings-page.php:173
+msgid "Advanced settings"
+msgstr "고급 설정"
+
+#: admin-settings-page.php:160
+msgid "Already have a website in Hitsteps? Paste its API key below instead of using automatic connection."
+msgstr "Hitsteps에 이미 웹사이트가 있나요? 자동 연결 대신 아래에 API 키를 붙여넣으세요."
+
+#: admin-settings-page.php:278
+msgid "App Store"
+msgstr "App Store"
+
+#: hitsteps.php:1408
+#: hitsteps.php:1759
+msgid "Auto-Detect"
+msgstr "자동 감지"
+
+#: hitsteps.php:835
+#: hitsteps.php:860
+msgid "Cannot find your website address"
+msgstr "웹사이트 주소를 찾을 수 없습니다"
+
+#: hitsteps.php:836
+#: hitsteps.php:861
+msgid "Cannot find your website name"
+msgstr "웹사이트 이름을 찾을 수 없습니다"
+
+#: admin-settings-page.php:77
+msgid "Choose how to connect"
+msgstr "연결 방법 선택"
+
+#: admin-settings-page.php:221
+msgid "Choose the map shown on the WordPress dashboard."
+msgstr "WordPress 대시보드에 표시할 지도를 선택하세요."
+
+#: hitsteps.php:1445
+msgid "Chrome extension"
+msgstr "Chrome 확장 프로그램"
+
+#: admin-settings-page.php:236
+msgid "Click \"Create account and connect\" (or log in)."
+msgstr "\"계정 만들고 연결\"을 클릭하세요(또는 로그인)."
+
+#: admin-settings-page.php:238
+msgid "Come back and open the dashboard: your visit shows as a live visitor."
+msgstr "돌아와 대시보드를 여세요: 방문이 실시간 방문자로 표시됩니다."
+
+#: hitsteps.php:638
+msgid "Connect Hitsteps Analytics."
+msgstr "Hitsteps 분석 연결."
+
+#: admin-settings-page.php:73
+msgid "Connect Hitsteps automatically"
+msgstr "Hitsteps 자동 연결"
+
+#: admin-settings-page.php:159
+msgid "Connect with an API key"
+msgstr "API 키로 연결"
+
+#: admin-settings-page.php:43
+msgid "Connect your site in one step. Create your account below and Hitsteps installs the tracking for you. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "한 번에 사이트를 연결하세요. 아래에서 계정을 만들면 Hitsteps가 추적 코드를 대신 설치합니다. 7일 무료 체험을 시작하세요. 체험이 끝나기 전에 언제든지 취소할 수 있습니다."
+
+#: admin-settings-page.php:57
+msgid "Connect your site to start tracking."
+msgstr "추적을 시작하려면 사이트를 연결하세요."
+
+#: admin-settings-page.php:163
+msgid "Connected and tracking"
+msgstr "연결되었으며 추적 중"
+
+#: admin-settings-page.php:295
+msgid "Contact support"
+msgstr "지원팀에 문의"
+
+#: admin-settings-page.php:293
+msgid "Contact-form analytics"
+msgstr "문의 양식 분석"
+
+#: admin-settings-page.php:217
+msgid "Contact-form context"
+msgstr "문의 양식 맥락"
+
+#: init.gravityform.php:293
+msgid "Contain a link to click and view visitor profile in web dashboard"
+msgstr "웹 대시보드에서 방문자 프로필을 열 수 있는 링크 포함"
+
+#: admin-settings-page.php:206
+msgid "Count clicks so Hitsteps can build heatmaps and page interaction reports."
+msgstr "Hitsteps가 히트맵과 페이지 상호작용 보고서를 만들 수 있도록 클릭을 집계합니다."
+
+#: admin-settings-page.php:74
+msgid "Create an account, or log in to the one you have. We install the API key for you: no code and no theme edits."
+msgstr "계정을 만들거나 기존 계정으로 로그인하세요. API 키는 저희가 설치합니다: 코드도, 테마 수정도 필요 없습니다."
+
+#: admin-settings-page.php:78
+msgid "Create account"
+msgstr "계정 만들기"
+
+#: admin-settings-page.php:119
+msgid "Create account and connect"
+msgstr "계정 만들고 연결"
+
+#: hitsteps.php:1441
+msgid "Custom Offline Icon: (optional)"
+msgstr "사용자 지정 오프라인 아이콘: (선택 사항)"
+
+#: hitsteps.php:1439
+msgid "Custom Online Icon: (optional)"
+msgstr "사용자 지정 온라인 아이콘: (선택 사항)"
+
+#: hitsteps.php:1904
+msgid "Daily Pageviews"
+msgstr "일일 페이지뷰"
+
+#: admin-settings-page.php:176
+#: admin-settings-page.php:177
+msgid "Dashboard summary"
+msgstr "대시보드 요약"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Device"
+msgstr "기기"
+
+#: api.payload.php:196
+#: api.payload.php:368
+msgid "Direct"
+msgstr "직접"
+
+#: init.cf7.php:110
+#: init.ninjaform.php:124
+msgid "Disable Visitor Base Visits"
+msgstr "방문자 기반 비활성화"
+
+#: init.cf7.php:107
+#: init.ninjaform.php:120
+msgid "Disable Visitor IP, Name, ISP and Country information"
+msgstr "방문자 IP, 이름, ISP 및 국가 정보 비활성화"
+
+#: init.cf7.php:109
+#: init.ninjaform.php:123
+msgid "Disable Visitor More Information Link"
+msgstr "방문자 추가 정보 링크 비활성화"
+
+#: init.cf7.php:108
+#: init.ninjaform.php:122
+msgid "Disable Visitor Viewed Pages Path"
+msgstr "방문자가 본 페이지 경로 비활성화"
+
+#: hitsteps.php:616
+msgid "Dismiss"
+msgstr "닫기"
+
+#: admin-settings-page.php:276
+msgid "Download Hitsteps on the App Store"
+msgstr "App Store에서 Hitsteps 다운로드"
+
+#: admin-settings-page.php:278
+msgid "Download on the"
+msgstr "다운로드"
+
+#: admin-settings-page.php:95
+#: admin-settings-page.php:133
+msgid "Email"
+msgstr "이메일"
+
+#: hitsteps.php:837
+msgid "Email address is required"
+msgstr "이메일 주소가 필요합니다"
+
+#: admin-settings-page.php:187
+msgid "Enabled"
+msgstr "활성화됨"
+
+#: admin-settings-page.php:298
+#: hitsteps.php:616
+msgid "Enjoying Hitsteps?"
+msgstr "Hitsteps가 마음에 드시나요?"
+
+#: admin-settings-page.php:166
+msgid "Enter your website's Hitsteps API key"
+msgstr "웹사이트의 Hitsteps API 키를 입력하세요"
+
+#: admin-settings-page.php:79
+msgid "Existing account"
+msgstr "기존 계정"
+
+#: welcome-demo.php:24
+msgid "Explore a made-up shop with example visitors. No signup needed. This demo does not show traffic from your website."
+msgstr "가상의 쇼핑몰을 예시 방문자와 함께 살펴보세요. 가입이 필요하지 않습니다. 이 데모는 귀하의 웹사이트 트래픽을 표시하지 않습니다."
+
+#: admin-settings-page.php:167
+msgid "Find API key"
+msgstr "API 키 찾기"
+
+#: admin-settings-page.php:169
+msgid "Find the key under Tracking Code in your Hitsteps website settings. Each website has its own key."
+msgstr "Hitsteps 웹사이트 설정의 추적 코드에서 키를 찾으세요. 각 웹사이트에는 고유한 키가 있습니다."
+
+#: hitsteps.php:1445
+msgid "Firefox add-on"
+msgstr "Firefox 애드온"
+
+#: api.payload.php:260
+msgid "First Visited From"
+msgstr "첫 방문 출처"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "First visited"
+msgstr "첫 방문"
+
+#: admin-settings-page.php:143
+msgid "Forgot password?"
+msgstr "비밀번호를 잊으셨나요?"
+
+#: admin-settings-page.php:216
+msgid "Form conversions and visitor context"
+msgstr "양식 전환 및 방문자 맥락"
+
+#: api.payload.php:158
+#: api.payload.php:199
+#: api.payload.php:330
+#: api.payload.php:371
+msgid "From"
+msgstr "출처"
+
+#: admin-settings-page.php:280
+msgid "Get Hitsteps on Google Play"
+msgstr "Google Play에서 Hitsteps 받기"
+
+#: admin-settings-page.php:282
+msgid "Get it on"
+msgstr "받기"
+
+#: admin-settings-page.php:282
+msgid "Google Play"
+msgstr "Google Play"
+
+#: init.gravityform.php:48
+msgid "HS Analytics"
+msgstr "HS Analytics"
+
+#: init.gravityform.php:378
+msgid "HS Base Ref"
+msgstr "HS 기본 추천 유입"
+
+#: admin-settings-page.php:206
+#: admin-settings-page.php:207
+#: admin-settings-page.php:265
+msgid "Heatmaps and Page Analysis"
+msgstr "히트맵 및 페이지 분석"
+
+#: admin-settings-page.php:288
+msgid "Help and resources"
+msgstr "도움말 및 리소스"
+
+#: hitsteps.php:6
+#: hitsteps.php:459
+msgid "Hitsteps"
+msgstr "Hitsteps"
+
+#: hitsteps.php:1233
+msgid "Hitsteps - Your Analytics Summary"
+msgstr "Hitsteps - 분석 요약"
+
+#: hitsteps.php:1043
+#: hitsteps.php:1110
+#: hitsteps.php:1171
+#: hitsteps.php:1212
+msgid "Hitsteps API code is not installed. Please open WordPress settings -> Hitsteps for instructions."
+msgstr "Hitsteps API 코드가 설치되어 있지 않습니다. 안내를 보려면 WordPress 설정 -> Hitsteps를 여세요."
+
+#: init.cf7.php:86
+#: api.payload.php:149
+#: api.payload.php:321
+#: hitsteps.php:545
+#: init.ninjaform.php:212
+#: init.gravityform.php:63
+#: init.gravityform.php:697
+msgid "Hitsteps Analytics"
+msgstr "Hitsteps 분석"
+
+#: init.gravityform.php:392
+#: init.gravityform.php:700
+msgid "Hitsteps Base Referral"
+msgstr "Hitsteps 기본 추천 유입"
+
+#: commerce-woocommerce.php:1054
+msgid "Hitsteps Commerce has %d order event that needs attention."
+msgid_plural "Hitsteps Commerce has %d order events that need attention."
+msgstr[0] "Hitsteps Commerce에 확인이 필요한 주문 이벤트가 %d개 있습니다."
+
+#: hitsteps.php:1285
+msgid "Hitsteps Live Chat Support"
+msgstr "Hitsteps 실시간 채팅 지원"
+
+#: init.gravityform.php:703
+msgid "Hitsteps Most Recent External Referral"
+msgstr "Hitsteps 최신 외부 추천 유입"
+
+#: hitsteps.php:459
+msgid "Hitsteps Options"
+msgstr "Hitsteps 옵션"
+
+#: init.gravityform.php:761
+msgid "Hitsteps Recent Referral"
+msgstr "Hitsteps 최근 추천 유입"
+
+#: hitsteps.php:1519
+msgid "Hitsteps Statistics"
+msgstr "Hitsteps 통계"
+
+#: init.ninjaform.php:87
+msgid "Hitsteps Tracker"
+msgstr "Hitsteps 추적"
+
+#: hitsteps.php:3
+msgid "Hitsteps Web Analytics"
+msgstr "Hitsteps Web Analytics"
+
+#: admin-settings-page.php:273
+msgid "Hitsteps analytics dashboard preview"
+msgstr "Hitsteps 분석 대시보드 미리보기"
+
+#: api.payload.php:146
+#: api.payload.php:250
+#: api.payload.php:318
+msgid "Hitsteps error #%1$s: %2$s"
+msgstr "Hitsteps 오류 #%1$s: %2$s"
+
+#: admin-settings-page.php:41
+msgid "Hitsteps for WordPress"
+msgstr "WordPress용 Hitsteps"
+
+#: admin-settings-page.php:275
+msgid "Hitsteps mobile apps"
+msgstr "Hitsteps 모바일 앱"
+
+#: hitsteps.php:1443
+msgid "Hitsteps offers a built-in live chat feature. The widget shows an online support icon when you are online and an offline message form icon when you are not online."
+msgstr "Hitsteps에는 내장 실시간 채팅 기능이 있습니다. 온라인일 때 위젯은 온라인 지원 아이콘을 표시하고, 오프라인일 때는 오프라인 메시지 양식을 표시합니다."
+
+#: admin-settings-page.php:36
+msgid "Hitsteps settings"
+msgstr "Hitsteps 설정"
+
+#: admin-settings-page.php:57
+msgid "Hitsteps settings saved."
+msgstr "Hitsteps 설정이 저장되었습니다."
+
+#: hitsteps.php:44
+msgid "Hitsteps tracking code not shown because you're an administrator and you've configured the Hitsteps plugin to ignore administrator visits."
+msgstr "관리자이며 Hitsteps 플러그인이 관리자 방문을 무시하도록 설정되어 있어 Hitsteps 추적 코드가 표시되지 않습니다."
+
+#: api.payload.php:102
+msgid "Hitsteps webserver is down at moment. connection couldn't established."
+msgstr "현재 Hitsteps 웹서버를 사용할 수 없습니다. 연결을 설정할 수 없습니다."
+
+#: api.payload.php:321
+msgid "Hitsteps: You can hide this column"
+msgstr "Hitsteps: 이 열을 숨길 수 있습니다"
+
+#: admin-settings-page.php:107
+msgid "How did you hear about Hitsteps?"
+msgstr "Hitsteps를 어떻게 알게 되셨나요?"
+
+#: admin-settings-page.php:114
+msgid "I agree to the <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps terms</a> and <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">privacy policy</a>. I also agree to let Hitsteps send me emails about my website and service, and I want to create a Hitsteps account and get this website's API key automatically from Hitsteps servers."
+msgstr "저는 <a href=\"https://www.hitsteps.com/terms.php\" target=\"_blank\" rel=\"noopener noreferrer\">Hitsteps 약관</a> 및 <a href=\"https://www.hitsteps.com/privacy.php\" target=\"_blank\" rel=\"noopener noreferrer\">개인정보 처리방침</a>에 동의합니다. 또한 Hitsteps가 제 웹사이트와 서비스에 관한 이메일을 보내는 것에 동의하며, Hitsteps 계정을 만들고 이 웹사이트의 API 키를 Hitsteps 서버에서 자동으로 받고 싶습니다."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "IP"
+msgstr "IP"
+
+#: admin-settings-page.php:197
+msgid "Identity focus"
+msgstr "신원 우선"
+
+#: hitsteps.php:616
+msgid "If it is useful to you, an honest review on WordPress.org helps other site owners find it. Good or bad, we read every one."
+msgstr "도움이 되셨다면 WordPress.org에 솔직한 후기를 남겨 주세요. 다른 사이트 운영자가 찾는 데 도움이 됩니다. 좋든 나쁘든 모든 후기를 읽습니다."
+
+#: admin-settings-page.php:201
+#: admin-settings-page.php:202
+msgid "Ignore administrator activity"
+msgstr "관리자 활동 무시"
+
+#: init.cf7.php:127
+msgid "Insert Tag"
+msgstr "태그 삽입"
+
+#: admin-settings-page.php:248
+msgid "JavaScript tracking code"
+msgstr "JavaScript 추적 코드"
+
+#: api.payload.php:213
+#: api.payload.php:385
+msgid "Know more about this visitor"
+msgstr "이 방문자에 대해 더 알아보기"
+
+#: hitsteps.php:1407
+#: hitsteps.php:1758
+msgid "Language:"
+msgstr "언어:"
+
+#: admin-settings-page.php:298
+msgid "Leave a WordPress.org review"
+msgstr "WordPress.org에 리뷰 남기기"
+
+#: hitsteps.php:616
+msgid "Leave a review"
+msgstr "후기 남기기"
+
+#: admin-settings-page.php:262
+msgid "Live visitor journeys and recent activity"
+msgstr "실시간 방문자 여정 및 최근 활동"
+
+#: admin-settings-page.php:186
+msgid "Live visitor paths are available alongside summary, recent visitors, and map."
+msgstr "실시간 방문자 경로는 요약, 최근 방문자, 지도와 함께 사용할 수 있습니다."
+
+#: admin-settings-page.php:144
+msgid "Log in and connect"
+msgstr "로그인하고 연결"
+
+#: api.payload.php:269
+msgid "Most Recent Referral"
+msgstr "가장 최근 유입 출처"
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Name"
+msgstr "이름"
+
+#: admin-settings-page.php:103
+msgid "Nickname"
+msgstr "닉네임"
+
+#: hitsteps.php:839
+msgid "Nickname is required"
+msgstr "닉네임이 필요합니다"
+
+#: hitsteps.php:1727
+#: hitsteps.php:1729
+#: hitsteps.php:1731
+#: hitsteps.php:1733
+#: hitsteps.php:1735
+#: hitsteps.php:1737
+#: hitsteps.php:1740
+#: hitsteps.php:1742
+#: hitsteps.php:1744
+#: hitsteps.php:1746
+#: hitsteps.php:1748
+#: hitsteps.php:1751
+#: hitsteps.php:1753
+#: hitsteps.php:1756
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "No"
+msgstr "아니요"
+
+#: admin-settings-page.php:118
+msgid "No tracking starts until the API key is installed."
+msgstr "API 키가 설치될 때까지 추적이 시작되지 않습니다."
+
+#: hitsteps.php:840
+#: hitsteps.php:862
+msgid "Nonce is invalid"
+msgstr "보안 토큰이 유효하지 않습니다"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+#: admin-settings-page.php:222
+msgid "Off"
+msgstr "끄기"
+
+#: admin-settings-page.php:177
+#: admin-settings-page.php:182
+#: admin-settings-page.php:192
+#: admin-settings-page.php:197
+#: admin-settings-page.php:202
+#: admin-settings-page.php:207
+#: admin-settings-page.php:212
+#: admin-settings-page.php:217
+msgid "On"
+msgstr "켜기"
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1241
+msgid "Online"
+msgstr "온라인"
+
+#: admin-settings-page.php:263
+msgid "Online Visual visitor paths"
+msgstr "Online Visual 방문자 경로"
+
+#: admin-settings-page.php:186
+#: hitsteps.php:1203
+msgid "Online Visual widget"
+msgstr "Online Visual 위젯"
+
+#: admin-settings-page.php:49
+#: admin-settings-page.php:292
+msgid "Open dashboard"
+msgstr "대시보드 열기"
+
+#: admin-settings-page.php:169
+msgid "Open setup guide"
+msgstr "설정 가이드 열기"
+
+#: admin-settings-page.php:237
+msgid "Open your own site once in a private window."
+msgstr "시크릿 창에서 내 사이트를 한 번 열어 보세요."
+
+#: api.payload.php:158
+#: api.payload.php:330
+msgid "Org/ISP"
+msgstr "Org/ISP"
+
+#: admin-settings-page.php:294
+msgid "Other integrations"
+msgstr "기타 통합"
+
+#: api.payload.php:154
+#: api.payload.php:326
+msgid "PC"
+msgstr "PC"
+
+#: admin-settings-page.php:99
+#: admin-settings-page.php:137
+msgid "Password"
+msgstr "비밀번호"
+
+#: hitsteps.php:838
+msgid "Password is required"
+msgstr "비밀번호가 필요합니다"
+
+#: api.payload.php:155
+#: api.payload.php:327
+msgid "Phone"
+msgstr "전화"
+
+#: hitsteps.php:1453
+msgid "Please configure the Hitsteps API code in WordPress settings -> Hitsteps before using the chat widget."
+msgstr "채팅 위젯을 사용하기 전에 WordPress 설정 -> Hitsteps에서 Hitsteps API 코드를 구성하세요."
+
+#: hitsteps.php:1799
+msgid "Please configure your Hitsteps API code in WordPress settings -> Hitsteps before using the statistics widget."
+msgstr "통계 위젯을 사용하기 전에 WordPress 설정 -> Hitsteps에서 Hitsteps API 코드를 구성하세요."
+
+#: init.woocommerce.php:256
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable WooCommerce email analytics."
+msgstr "WooCommerce 이메일 분석을 활성화하려면 WordPress 설정 페이지에서 Hitsteps API 코드를 활성화하세요."
+
+#: init.cf7.php:178
+#: init.ninjaform.php:68
+msgid "Please enable the Hitsteps API code on the WordPress settings page to enable contact form analytics."
+msgstr "문의 양식 분석을 활성화하려면 WordPress 설정 페이지에서 Hitsteps API 코드를 활성화하세요."
+
+#: init.gravityform.php:271
+msgid "Please install the Hitsteps API code for this feature to work. You can find it in the Hitsteps menu under Settings."
+msgstr "이 기능을 사용하려면 Hitsteps API 코드를 설치하세요. Hitsteps 메뉴의 설정에서 찾을 수 있습니다."
+
+#: api.payload.php:117
+msgid "Please install the Hitsteps API code from the settings menu."
+msgstr "설정 메뉴에서 Hitsteps API 코드를 설치하세요."
+
+#: admin-settings-page.php:197
+msgid "Prefer email"
+msgstr "이메일 우선"
+
+#: admin-settings-page.php:197
+msgid "Prefer name"
+msgstr "이름 우선"
+
+#: admin-settings-page.php:241
+msgid "Read the complete WordPress setup guide"
+msgstr "전체 WordPress 설정 가이드 읽기"
+
+#: hitsteps.php:5
+msgid "Real-time visitor analytics and tracking for WordPress with visitor journeys, heatmaps, live chat, WooCommerce context, and uptime alerts."
+msgstr "방문자 여정, 히트맵, 실시간 채팅, WooCommerce 맥락, 가동 시간 알림을 포함한 WordPress용 실시간 방문자 분석 및 추적."
+
+#: admin-settings-page.php:251
+msgid "Real-time website statistics"
+msgstr "실시간 웹사이트 통계"
+
+#: init.gravityform.php:747
+msgid "Recent Referral"
+msgstr "최근 유입 출처"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "Recent pageviews are"
+msgstr "최근 페이지뷰는"
+
+#: init.gravityform.php:199
+msgid "Recent visitor pageviews path and their referrers will be shown in email"
+msgstr "방문자의 최근 페이지뷰 경로와 유입 출처가 이메일에 표시됩니다"
+
+#: hitsteps.php:1250
+msgid "Recent visitors"
+msgstr "최근 방문자"
+
+#: admin-settings-page.php:181
+#: admin-settings-page.php:182
+msgid "Recent visitors widget"
+msgstr "최근 방문자 위젯"
+
+#: admin-settings-page.php:191
+msgid "Recommended because dashboard widgets contain your private Hitsteps API key."
+msgstr "대시보드 위젯에는 개인 Hitsteps API 키가 포함되므로 권장됩니다."
+
+#: admin-settings-page.php:211
+msgid "Record paid order revenue and include buyer details and recent page paths in New Order emails."
+msgstr "결제된 주문 매출을 기록하고 새 주문 이메일에 구매자 세부 정보와 최근 페이지 경로를 포함합니다."
+
+#: admin-settings-page.php:216
+msgid "Record successful supported form submissions and add visitor details to notifications. Contact Form 7, Ninja Forms, and Gravity Forms can enable Hitsteps in their builders."
+msgstr "지원되는 양식 제출 성공을 기록하고 알림에 방문자 세부 정보를 추가합니다. Contact Form 7, Ninja Forms, Gravity Forms는 각 양식 작성기에서 Hitsteps를 활성화할 수 있습니다."
+
+#: admin-settings-page.php:227
+msgid "Save changes"
+msgstr "변경 사항 저장"
+
+#: admin-settings-page.php:42
+msgid "See who is on your site right now"
+msgstr "지금 내 사이트에 누가 있는지 확인하세요"
+
+#: hitsteps.php:1860
+msgid "Settings"
+msgstr "설정"
+
+#: hitsteps.php:1733
+msgid "Show New Visitors Count for Today"
+msgstr "오늘 새 방문자 수 표시"
+
+#: hitsteps.php:1744
+msgid "Show New Visitors Count for Yesterday"
+msgstr "어제 새 방문자 수 표시"
+
+#: hitsteps.php:1737
+msgid "Show New Visits % Today"
+msgstr "오늘 새 방문 비율 표시"
+
+#: hitsteps.php:1748
+msgid "Show New Visits % Yesterday"
+msgstr "어제 새 방문 비율 표시"
+
+#: hitsteps.php:1731
+msgid "Show Pageviews Today"
+msgstr "오늘 페이지뷰 표시"
+
+#: hitsteps.php:1742
+msgid "Show Pageviews Yesterday"
+msgstr "어제 페이지뷰 표시"
+
+#: hitsteps.php:1735
+msgid "Show Returning Visitors Today"
+msgstr "오늘 재방문자 표시"
+
+#: hitsteps.php:1746
+msgid "Show Returning Visitors Yesterday"
+msgstr "어제 재방문자 표시"
+
+#: hitsteps.php:1751
+msgid "Show Total Pageviews"
+msgstr "총 페이지뷰 표시"
+
+#: hitsteps.php:1753
+msgid "Show Total Visits"
+msgstr "총 방문수 표시"
+
+#: init.gravityform.php:221
+msgid "Show Visitor Base"
+msgstr "방문자 기반 표시"
+
+#: init.gravityform.php:144
+msgid "Show Visitor IP and Details"
+msgstr "방문자 IP 및 세부 정보 표시"
+
+#: init.gravityform.php:259
+msgid "Show Visitor Link"
+msgstr "방문자 링크 표시"
+
+#: init.gravityform.php:184
+msgid "Show Visitor Path"
+msgstr "방문자 경로 표시"
+
+#: hitsteps.php:1729
+msgid "Show Visits Today"
+msgstr "오늘 방문 표시"
+
+#: hitsteps.php:1740
+msgid "Show Vists Yesterday"
+msgstr "어제 방문 표시"
+
+#: hitsteps.php:1727
+msgid "Show online counts"
+msgstr "온라인 수 표시"
+
+#: admin-settings-page.php:181
+msgid "Show recent visitor activity on the WordPress dashboard."
+msgstr "WordPress 대시보드에 최근 방문자 활동을 표시합니다."
+
+#: admin-settings-page.php:176
+msgid "Show the Hitsteps analytics summary on the WordPress dashboard."
+msgstr "WordPress 대시보드에 Hitsteps 분석 요약을 표시합니다."
+
+#: api.payload.php:156
+#: api.payload.php:328
+msgid "Tablet"
+msgstr "태블릿"
+
+#: hitsteps.php:900
+msgid "The Hitsteps registration service returned an invalid API code."
+msgstr "Hitsteps 등록 서비스가 유효하지 않은 API 코드를 반환했습니다."
+
+#: init.gravityform.php:109
+#: init.gravityform.php:431
+#: init.gravityform.php:800
+msgid "This label is only for your reference on this page. Visitors will not see it."
+msgstr "이 레이블은 이 페이지에서 참고용으로만 사용됩니다. 방문자에게는 보이지 않습니다."
+
+#: hitsteps.php:1724
+msgid "This widget lets you show visitor statistics publicly in your sidebar."
+msgstr "이 위젯을 사용하면 사이드바에 방문자 통계를 공개적으로 표시할 수 있습니다."
+
+#: admin-settings-page.php:233
+msgid "Three steps to your first live visit"
+msgstr "첫 실시간 방문까지 세 단계"
+
+#: hitsteps.php:1403
+#: hitsteps.php:1721
+msgid "Title:"
+msgstr "제목:"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "To"
+msgstr "대상"
+
+#: init.cf7.php:113
+msgid "To use the value input through this field in a mail field, you need to insert the corresponding mail-tag %s into the field on the Mail tab."
+msgstr "이 필드에 입력된 값을 메일 필드에서 사용하려면 메일 탭의 필드에 해당 메일 태그 %s를 삽입해야 합니다."
+
+#: admin-settings-page.php:222
+#: hitsteps.php:1242
+msgid "Today"
+msgstr "오늘"
+
+#: admin-settings-page.php:57
+msgid "Tracking is connected and your dashboard widgets are ready."
+msgstr "추적이 연결되었고 대시보드 위젯이 준비되었습니다."
+
+#: admin-settings-page.php:246
+msgid "Tracking non-WordPress pages?"
+msgstr "WordPress가 아닌 페이지를 추적하시나요?"
+
+#: welcome-demo.php:25
+msgid "Try Godview with example data"
+msgstr "예시 데이터로 Godview 체험하기"
+
+#: hitsteps.php:1756
+msgid "Use Custom Theme?"
+msgstr "사용자 지정 테마 사용?"
+
+#: admin-settings-page.php:196
+msgid "Use logged-in names or comment emails to recognize visitors when permitted."
+msgstr "허용된 경우 로그인 이름이나 댓글 이메일로 방문자를 인식합니다."
+
+#: admin-settings-page.php:201
+msgid "Use the dashboard cookie method to keep administrator visits out of reports."
+msgstr "관리자 방문이 보고서에 포함되지 않도록 대시보드 쿠키 방법을 사용합니다."
+
+#: admin-settings-page.php:246
+msgid "Use this snippet only on pages that are not already covered by this WordPress plugin."
+msgstr "이 WordPress 플러그인으로 이미 처리되지 않는 페이지에서만 이 스니펫을 사용하세요."
+
+#: init.gravityform.php:159
+msgid "Visitor IP, ISP, Name and details will be shown in email"
+msgstr "방문자 IP, ISP, 이름 및 세부 정보가 이메일에 표시됩니다"
+
+#: init.gravityform.php:236
+msgid "Visitor first landing time, landing page and landing referrer will be shown"
+msgstr "방문자의 첫 도착 시간, 랜딩 페이지 및 최초 유입 출처가 표시됩니다"
+
+#: admin-settings-page.php:196
+#: admin-settings-page.php:197
+msgid "Visitor identity"
+msgstr "방문자 신원"
+
+#: admin-settings-page.php:264
+msgid "Visitor map and traffic context"
+msgstr "방문자 지도 및 트래픽 맥락"
+
+#: admin-settings-page.php:221
+#: admin-settings-page.php:222
+msgid "Visitor map widget"
+msgstr "방문자 지도 위젯"
+
+#: hitsteps.php:1243
+msgid "Visitors Map"
+msgstr "방문자 지도"
+
+#: admin-settings-page.php:164
+msgid "Website API key"
+msgstr "웹사이트 API 키"
+
+#: admin-settings-page.php:159
+msgid "Website connection"
+msgstr "웹사이트 연결"
+
+#: hitsteps.php:513
+#: hitsteps.php:561
+msgid "Website last 48 hours pageviews graph"
+msgstr "지난 48시간 페이지뷰 그래프"
+
+#: hitsteps.php:1443
+msgid "What is this widget?"
+msgstr "이 위젯은 무엇인가요?"
+
+#: admin-settings-page.php:259
+msgid "What you get"
+msgstr "제공되는 것"
+
+#: admin-settings-page.php:212
+msgid "WooCommerce context"
+msgstr "WooCommerce 맥락"
+
+#: admin-settings-page.php:266
+msgid "WooCommerce revenue and form conversions"
+msgstr "WooCommerce 매출 및 양식 전환"
+
+#: admin-settings-page.php:211
+msgid "WooCommerce revenue and visitor context"
+msgstr "WooCommerce 매출 및 방문자 맥락"
+
+#: admin-settings-page.php:291
+msgid "WordPress setup guide"
+msgstr "WordPress 설정 가이드"
+
+#: hitsteps.php:1726
+#: hitsteps.php:1728
+#: hitsteps.php:1730
+#: hitsteps.php:1732
+#: hitsteps.php:1734
+#: hitsteps.php:1736
+#: hitsteps.php:1739
+#: hitsteps.php:1741
+#: hitsteps.php:1743
+#: hitsteps.php:1745
+#: hitsteps.php:1747
+#: hitsteps.php:1750
+#: hitsteps.php:1752
+#: hitsteps.php:1755
+#: init.ninjaform.php:120
+#: init.ninjaform.php:122
+#: init.ninjaform.php:123
+#: init.ninjaform.php:124
+msgid "Yes"
+msgstr "예"
+
+#: hitsteps.php:834
+msgid "You need to accept the terms and conditions."
+msgstr "이용 약관에 동의해야 합니다."
+
+#: hitsteps.php:1044
+#: hitsteps.php:1111
+#: hitsteps.php:1172
+#: hitsteps.php:1213
+msgid "You need a Hitsteps account to get an API key. Start a 7-day free trial. Cancel anytime before it ends."
+msgstr "API 키를 받으려면 Hitsteps 계정이 필요합니다. 7일 무료 체험을 시작하세요. 체험이 끝나기 전에 언제든지 취소할 수 있습니다."
+
+#: admin-settings-page.php:160
+msgid "Your API key is installed. You can replace it here if this WordPress site should report to another Hitsteps website."
+msgstr "API 키가 설치되어 있습니다. 이 WordPress 사이트가 다른 Hitsteps 웹사이트로 보고해야 하는 경우 여기에서 교체할 수 있습니다."
+
+#: hitsteps.php:1405
+#: hitsteps.php:1722
+msgid "Your Comment:"
+msgstr "댓글:"
+
+#: hitsteps.php:1025
+#: hitsteps.php:1095
+#: hitsteps.php:1156
+#: hitsteps.php:1206
+msgid "Your browser cannot show our widget iframe. Please open the Hitsteps dashboard manually."
+msgstr "브라우저가 위젯의 내장 프레임을 표시할 수 없습니다. Hitsteps 대시보드를 수동으로 여세요."
+
+#: hitsteps.php:1445
+msgid "can notify you about incoming messages and let you chat with visitors."
+msgstr "들어오는 메시지를 알려주고 방문자와 채팅할 수 있게 합니다."
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "from"
+msgstr "출처"
+
+#: api.payload.php:169
+#: api.payload.php:341
+msgid "landed on"
+msgstr "도착한 페이지"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "minutes"
+msgstr "분"
+
+#: api.payload.php:353
+msgid "more than"
+msgstr "초과"
+
+#: api.payload.php:352
+msgid "more than 50"
+msgstr "50 초과"
+
+#: hitsteps.php:1445
+msgid "or"
+msgstr "또는"
+
+#: api.payload.php:184
+#: api.payload.php:356
+msgid "pages, result in spending"
+msgstr "페이지, 머문 시간"
+
+#: admin-settings-page.php:251
+msgid "real-time web visitor analytics and chat support"
+msgstr "실시간 웹 방문자 분석 및 채팅 지원"
+
+#: api.payload.php:199
+#: api.payload.php:371
+msgid "visited"
+msgstr "방문함"
+
+#: admin-settings-page.php:152
+msgid "Start your 7-day Pro trial on hitsteps.com"
+msgstr "hitsteps.com에서 7일 Pro 체험 시작하기"
+
+#: wordpress-expired-notice.php:116
+msgid "Hitsteps is installed on this site but is not recording visits."
+msgstr "Hitsteps가 이 사이트에 설치되어 있지만 방문을 기록하지 않고 있습니다."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate your Hitsteps plan to see your visitors, live activity and reports again."
+msgstr "Hitsteps 요금제를 다시 활성화하면 방문자, 실시간 활동, 보고서를 다시 볼 수 있습니다."
+
+#: wordpress-expired-notice.php:116
+msgid "Reactivate Hitsteps"
+msgstr "Hitsteps 다시 활성화"
+
+#: wordpress-expired-notice.php:116
+#, php-format
+msgid "No longer using Hitsteps? You can remove it on the %1$sPlugins%2$s screen."
+msgstr "더 이상 Hitsteps를 사용하지 않나요? %1$s플러그인%2$s 화면에서 제거할 수 있습니다."
+
+#: admin-settings-page.php:169
+msgid "Connected, but not recording visits"
+msgstr "연결되었지만 방문을 기록하지 않고 있습니다"
+
+
+#: admin-settings-page.php:177
+msgid "API key not recognized"
+msgstr "API 키를 인식할 수 없습니다"
+
+#: admin-settings-page.php:177
+msgid "API key incomplete"
+msgstr "API 키가 완전하지 않습니다"
+
+#: admin-settings-page.php:61
+msgid "We couldn't find a Hitsteps website for this API key, so no visits are recorded yet. Copy the API key from your website settings in Hitsteps and paste it again."
+msgstr "이 API 키에 해당하는 Hitsteps 웹사이트를 찾지 못해 아직 방문이 기록되지 않습니다. Hitsteps의 웹사이트 설정에서 API 키를 복사해 다시 붙여넣으세요."
+
+#: admin-settings-page.php:61
+msgid "This is only the first part of your API key. Paste the full 37-character key from your website settings in Hitsteps to see your visitor stats in WordPress."
+msgstr "API 키의 앞부분만 입력되었습니다. WordPress에서 방문자 통계를 보려면 Hitsteps의 웹사이트 설정에서 37자 전체 키를 붙여넣으세요."
+
+#: admin-settings-page.php:199
+msgid "Show daily pageviews graph in post, page and product lists"
+msgstr "글, 페이지 및 상품 목록에 일일 페이지뷰 그래프 표시"
+
+#: admin-settings-page.php:207
+msgid "Show the last 48 hours pageviews graph in the WordPress admin bar"
+msgstr "워드프레스 관리자 표시줄에 최근 48시간의 페이지뷰 그래프 표시"
+
+#: wordpress-trial-banner.php:122
+msgid "One step left"
+msgstr "한 단계만 남았습니다"
+
+#: wordpress-trial-banner.php:123
+msgid "Choose your plan and add a card to start your 7-day free trial. You won't be charged during the trial."
+msgstr "요금제를 선택하고 카드를 추가하면 7일 무료 체험이 시작됩니다. 체험 기간에는 요금이 청구되지 않습니다."
+
+#: wordpress-trial-banner.php:124
+msgid "Account created"
+msgstr "계정 생성 완료"
+
+#: wordpress-trial-banner.php:124
+msgid "Tracking code installed"
+msgstr "추적 코드 설치 완료"
+
+#: wordpress-trial-banner.php:126
+msgid "Choose plan and start trial"
+msgstr "요금제 선택하고 체험 시작"
